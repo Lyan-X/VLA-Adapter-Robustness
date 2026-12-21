@@ -1,7 +1,7 @@
 {
   "source_results_sha256": "01a29432181f44a267e1b50403bfc90c9b2f45d5b9b0ae61b183b7e4dc9cd109",
   "source_effects_sha256": "8e6e7b4df4b8ad27631204715d00d469b5fdb3211ada99a91abbe0eab19927cd",
-  "released_rows_sha256": "36a99fcb5931fd4d4d155c62688189655f712e6775919ee3255d554f53cb8775",
+  "released_rows_sha256": "752aa82a5b42268f1a27cad70359206263fd07019a59d208c7f0bfa8b15b7066",
   "records": 9600,
   "contrast_count": 53,
   "source": "Goal 03.1 frozen final results and independent paired effects",
@@ -20,5 +20,8 @@
     "run_paired_eval_v3.py": "d312b36302b225da43ad7f7595206749fe49e79c2d6a1349d0a339c29dce7248",
     "controller_goal03.py": "64bda3084c67931eda3730afa5340a2a642ad35486c9f3685b2dba0e01a2e2ba",
     "test_augmentation_goal03.py": "730f0fcd4b888767fed5db2a970cfeb174b7ae35fb7743ac5c121ef6e490b810"
-  }
+  },
+  "rows_encoding": "UTF-8, LF",
+  "previous_declared_rows_sha256": "36a99fcb5931fd4d4d155c62688189655f712e6775919ee3255d554f53cb8775",
+  "previous_declared_rows_serialization": "UTF-8, CRLF"
 }

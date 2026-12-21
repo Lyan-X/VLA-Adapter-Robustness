@@ -2,7 +2,7 @@ path,category,license_basis,distribution_basis,sha256
 .gitattributes,documentation,MIT for project additions,Project documentation or metadata,2eff95436b63f11cb1442d3ca634f23a02e03d33ee7a174b2c2452306080869e
 .gitignore,documentation,MIT for project additions,Project documentation or metadata,0887d87709e3d87433d4bb8aa66615d307295ebdaca71a70609976741b6dad43
 ASSET_LICENSES.csv,rights record,See LICENSE and NOTICE,Release attribution or rights record,
-CITATION.cff,documentation,MIT for project additions,Project documentation or metadata,9a83835b1a6f10d6b793c4d506188b9e1f82bbda0e2cef55caafab294931f436
+CITATION.cff,documentation,MIT for project additions,Project documentation or metadata,48bdecbdf438039f5a9663cf066280522478360fe9d3814c43be34a1a58adbfc
 configs/augmentation/branches.json,configuration,MIT for project additions,Project configuration and source identifiers,75aca255431bbf182a8e7216940e303f9e1b1305b8b0784f2a9cb8f119d2f428
 configs/environment/conda-linux-64.explicit.txt,configuration,MIT for project additions,Project configuration and source identifiers,cbc2035d690c44e8460aa7c25d2b7d35481f10a1e20fb1a5f6f0da54c58e6e54
 configs/environment/requirements-linux-py310.txt,configuration,MIT for project additions,Project configuration and source identifiers,3c5de128f0dfdcc18a89503c7f1b31dbdb4f9597e0236c7a31c16b8ace658196
@@ -42,7 +42,7 @@ results/summary/episodes.csv,statistics,MIT for project compilation,Sanitized re
 results/summary/experiment_matrix.csv,statistics,MIT for project compilation,Sanitized records and derived statistics,db8ad184094567e4c3f2a29c684507a0a0c460763822623f7af93018d970c4e2
 results/summary/goal01_aggregate.csv,statistics,MIT for project compilation,Sanitized records and derived statistics,d4b8282db503eb92f05d4d240e2fb4788be39d59e86abca8845b65f45b77f372
 results/summary/goal02_training_loss.csv,statistics,MIT for project compilation,Sanitized records and derived statistics,84326adcdba8282af8172a6bc70756e4fe99df3c34b69232367aa113b072ca68
-results/summary/provenance.json,statistics,MIT for project compilation,Sanitized records and derived statistics,f5f7c6fe9b99c5f2b902fdd505d4c84840ed2c6773e284c844a3a3994f87a423
+results/summary/provenance.json,statistics,MIT for project compilation,Sanitized records and derived statistics,cd9213936d246d4164ec231de2f9703a30b4e8f62de76137c9ce790e42801de2
 results/summary/reference_effects.json,statistics,MIT for project compilation,Sanitized records and derived statistics,15f8b9dfe07d96e774bf741c0ea598d37f408f76c715af03b4ebf8f400e3b870
 results/summary/source_notes.md,statistics,MIT for project compilation,Sanitized records and derived statistics,530cff9bfa786387ed1941f7df802e81cea80f7403c4252c9a3e29acf5a05006
 results/summary/training_dynamics.csv,statistics,MIT for project compilation,Sanitized records and derived statistics,79f41fa30af81bcea08fa436c40009261ba8c5e635ae209267b8df9a9593b15a
@@ -73,6 +73,6 @@ src/vla_robustness/io.py,code,MIT with upstream attribution,Project code or attr
 src/vla_robustness/plotting.py,code,MIT with upstream attribution,Project code or attributed adaptation,d478c51bf046076d20fc2c46f815ae307026d058ce8bf536fa10f029f956d63c
 src/vla_robustness/statistics.py,code,MIT with upstream attribution,Project code or attributed adaptation,0cbb40c63cbb006ebc5d7bf033d52e09236772d914a721cdb587df14b1a38353
 tests/test_augmentation.py,code,MIT with upstream attribution,Project code or attributed adaptation,a10628710155ff2d33d2777e7753a3555c6c4e5ef78414a41d813d9a8e101445
-tests/test_release.py,code,MIT with upstream attribution,Project code or attributed adaptation,4c330b04dc02fb2a42559543a1d04f3c1b6ef16b0fade5e9e7bd30ee256d0954
+tests/test_release.py,code,MIT with upstream attribution,Project code or attributed adaptation,a2d2ff71ef72ef1b33ef6b72d592a65a86feece3a5d9f626b154958ac827007b
 tests/test_statistics.py,code,MIT with upstream attribution,Project code or attributed adaptation,6f1f53d2414322e696396de7aaaaad5751db0084c71fad92ad3666e6c16ef7a4
 RELEASE_MANIFEST.sha256,integrity,MIT for project additions,Generated SHA-256 list; excludes itself,

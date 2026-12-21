@@ -1,4 +1,5 @@
 import ast
+import hashlib
 import json
 import re
 import unittest
@@ -48,6 +49,11 @@ class ReleaseTests(unittest.TestCase):
                 if link.startswith(("https://","http://","#","mailto:")):continue
                 with self.subTest(page=p.relative_to(ROOT),link=link):
                     self.assertTrue((p.parent/link.split("#")[0]).exists())
+
+    def test_episode_provenance_hash(self):
+        data = json.loads((ROOT/"results/summary/provenance.json").read_text(encoding="utf-8"))
+        actual = hashlib.sha256((ROOT/"results/summary/episodes.csv").read_bytes()).hexdigest()
+        self.assertEqual(data["released_rows_sha256"], actual)
 
     def test_no_private_material(self):
         banned=("private_learning","current_state.md","engineering_log.md")
