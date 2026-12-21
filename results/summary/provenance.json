@@ -1,0 +1,24 @@
+{
+  "source_results_sha256": "01a29432181f44a267e1b50403bfc90c9b2f45d5b9b0ae61b183b7e4dc9cd109",
+  "source_effects_sha256": "8e6e7b4df4b8ad27631204715d00d469b5fdb3211ada99a91abbe0eab19927cd",
+  "released_rows_sha256": "36a99fcb5931fd4d4d155c62688189655f712e6775919ee3255d554f53cb8775",
+  "records": 9600,
+  "contrast_count": 53,
+  "source": "Goal 03.1 frozen final results and independent paired effects",
+  "transformation": "Column allowlist; removed source paths, trace/video paths, task names and operational telemetry.",
+  "identity": "Pair keys, task and state identifiers, protocol and checkpoint hashes retained.",
+  "scope": "Fixed-list evaluations with repeated scenes across models and seeds; not independent trials.",
+  "code_source_sha256": {
+    "finetune_goal03.py": "e21c251c456f26ec0c75c94894ad09a4cc15f91d9fc4d20cd4796bafa0bb0238",
+    "goal03_augmentation.py": "c8051b5bff85883fc18d5f1d82e4df3e662b3e6e6936bbfd366a00cd203e6f70",
+    "checkpoint_delta.py": "8a35fbfe7760263cb4680f898e8fc7a2c72e8b2cf7130a59be38d9a2f4f61772",
+    "checkpoint_stream.py": "f0f6f4f640a631a4e9d3d7862089ca11a674e46611a420ff8eaadfa294ccca73",
+    "policy_loader_v4.py": "1a3c11acf8ec80a0e0767cab3f353aa88ab0287c6cebfc3aa1f84fa9dbbbddc4",
+    "goal02_policy_loader.py": "a21954144b7ab8447d10a6b2e8ec2a8562831be7beb230f3a52b569887fc5cb0",
+    "run_spatial_goal02.py": "574e51ce7d559bb0a6532df1fedd9d36cd7d6a43ff614d0fcca1d6427a377293",
+    "run_plus_goal02_overlay.py": "34c74b8fb92b7d2f545aeaadbccc27a75fd013c3562170a9a7c44bed75a9b2af",
+    "run_paired_eval_v3.py": "d312b36302b225da43ad7f7595206749fe49e79c2d6a1349d0a339c29dce7248",
+    "controller_goal03.py": "64bda3084c67931eda3730afa5340a2a642ad35486c9f3685b2dba0e01a2e2ba",
+    "test_augmentation_goal03.py": "730f0fcd4b888767fed5db2a970cfeb174b7ae35fb7743ac5c121ef6e490b810"
+  }
+}

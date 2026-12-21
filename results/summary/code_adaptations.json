@@ -1,0 +1,38 @@
+{
+  "source_sha256": {
+    "finetune_goal03.py": "e21c251c456f26ec0c75c94894ad09a4cc15f91d9fc4d20cd4796bafa0bb0238",
+    "goal03_augmentation.py": "c8051b5bff85883fc18d5f1d82e4df3e662b3e6e6936bbfd366a00cd203e6f70",
+    "checkpoint_delta.py": "8a35fbfe7760263cb4680f898e8fc7a2c72e8b2cf7130a59be38d9a2f4f61772",
+    "checkpoint_stream.py": "f0f6f4f640a631a4e9d3d7862089ca11a674e46611a420ff8eaadfa294ccca73",
+    "policy_loader_v4.py": "1a3c11acf8ec80a0e0767cab3f353aa88ab0287c6cebfc3aa1f84fa9dbbbddc4",
+    "goal02_policy_loader.py": "a21954144b7ab8447d10a6b2e8ec2a8562831be7beb230f3a52b569887fc5cb0",
+    "run_spatial_goal02.py": "574e51ce7d559bb0a6532df1fedd9d36cd7d6a43ff614d0fcca1d6427a377293",
+    "run_plus_goal02_overlay.py": "34c74b8fb92b7d2f545aeaadbccc27a75fd013c3562170a9a7c44bed75a9b2af",
+    "run_paired_eval_v3.py": "d312b36302b225da43ad7f7595206749fe49e79c2d6a1349d0a339c29dce7248",
+    "controller_goal03.py": "64bda3084c67931eda3730afa5340a2a642ad35486c9f3685b2dba0e01a2e2ba",
+    "test_augmentation_goal03.py": "730f0fcd4b888767fed5db2a970cfeb174b7ae35fb7743ac5c121ef6e490b810",
+    "finetune_goal02.py": "4c79a2a8d7df4da520c7c05d85f4c96874195ef4dc0032ddc8d581837eda56fa",
+    "goal02_augmentation.py": "e1266f8d2654f7e4305183a5577e25b6e894b5001a36813278e6abfc6531206c"
+  },
+  "released_sha256": {
+    "finetune_goal03.py": "ffb562b6fb08ac00a3c31b157bc09ac4af02adb84ee37b9d5e55cbc52d5996b4",
+    "goal03_augmentation.py": "c8051b5bff85883fc18d5f1d82e4df3e662b3e6e6936bbfd366a00cd203e6f70",
+    "checkpoint_delta.py": "44e221ca1b53687d9ad354001575021034e3a3f2be5a764f8ad459af0515e2c7",
+    "checkpoint_stream.py": "2ea017fbdba3e62062bf2634eda4d2eb9f1ac020a2e64cb1fbd8f5cb36242987",
+    "policy_loader_v4.py": "1a3c11acf8ec80a0e0767cab3f353aa88ab0287c6cebfc3aa1f84fa9dbbbddc4",
+    "goal02_policy_loader.py": "f771df2f8de5885a128f2d95056efc2a39abeb49e37d96e484455abf9af94480",
+    "run_spatial_goal02.py": "90d3ad18bb9d460f2ef9df1de5c5b114c0ebdc2be2571837615a3d8c734ca790",
+    "run_plus_goal02_overlay.py": "3cc676e4dd685ada8c16848f7b7d5e942e6c4750d595904cee756f13d73cb904",
+    "run_paired_eval_v3.py": "d312b36302b225da43ad7f7595206749fe49e79c2d6a1349d0a339c29dce7248",
+    "controller_goal03.py": "64bda3084c67931eda3730afa5340a2a642ad35486c9f3685b2dba0e01a2e2ba",
+    "test_augmentation_goal03.py": "5c4332de0f1cf0c7c6e6d531fbfadc90abd5563ede2b91dcdd13ead7c0df7d0f",
+    "finetune_goal02.py": "761378f5b699f13a1a30d0122ac74587ab65e6cecfd94d80f6109e5c745556ea",
+    "goal02_augmentation.py": "e1266f8d2654f7e4305183a5577e25b6e894b5001a36813278e6abfc6531206c"
+  },
+  "changes": [
+    "Private paths replaced with runtime arguments or neutral text",
+    "Evaluation dispatch extended for pinned local Spatial-Pro",
+    "Spatial official baseline supports saved RNG state and a frozen manifest",
+    "No historical model weights or data shards included"
+  ]
+}

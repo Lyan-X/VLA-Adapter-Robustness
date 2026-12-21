@@ -1,0 +1,50 @@
+{
+  "source": {
+    "vla_adapter": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+    "libero": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "libero_plus": "4976dc30028e805ff8094b55501d532c48fec182"
+  },
+  "models": {
+    "spatial_pro": {
+      "repo": "VLA-Adapter/LIBERO-Spatial-Pro",
+      "revision": "cb023c6771fc62ea729d218f09ac0583c14f59d4"
+    },
+    "prismatic": {
+      "repo": "Stanford-ILIAD/prism-qwen25-extra-dinosiglip-224px-0_5b",
+      "revision": "5cfd2cc6da00c06e0be7abf35d43ec792d8e9498"
+    },
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+    },
+    "dino": {
+      "repo": "timm/vit_large_patch14_reg4_dinov2.lvd142m",
+      "revision": "f3c408e77602bb412aa65fb03dfa0d5f95cb3832"
+    },
+    "siglip": {
+      "repo": "timm/ViT-SO400M-14-SigLIP",
+      "revision": "9179d15177ece40964c50492136eda2f3e0c9f61"
+    }
+  },
+  "data": {
+    "spatial_rlds_revision": "6ce6aaaaabdbe590b1eef5cd29c0d33f14a08551",
+    "libero_plus_assets_revision": "dd2bd61b7d9a6fef1abc52d606e983b41886a149",
+    "libero_plus_archive_sha256": "96764a4bfbdaea98d4411598caeab235458318fe0f549611b93d1a323027b3cf"
+  },
+  "runtime": {
+    "python": "3.10.16",
+    "torch": "2.2.0+cu121",
+    "mujoco": "3.3.0",
+    "gpu": "RTX 4090",
+    "precision": "BF16"
+  },
+  "training": {
+    "seed": 20261216,
+    "optimizer_updates": 1000,
+    "lora_rank": 64,
+    "batch": 4,
+    "accumulation": 4,
+    "learning_rate": 0.0002,
+    "attention": "native PyTorch/Transformers"
+  }
+}

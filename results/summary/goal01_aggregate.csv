@@ -1,0 +1,13 @@
+scope,policy,condition,dimension,group,successes,episodes,rate
+Spatial baseline,spatial_pro,clean,all,all,495,500,0.99
+LoRA paired,start,clean,all,all,0,100,0.0
+LoRA paired,trained,clean,all,all,71,100,0.71
+Plus official subset,spatial_pro,clean,all,all,20,20,1.0
+Plus official subset,spatial_pro,perturbed,all,all,93,100,0.93
+Plus official subset,trained,clean,all,all,15,20,0.75
+Plus official subset,trained,perturbed,all,all,56,100,0.56
+LoRA extension Spatial,updates_3000,clean,all,all,82,100,0.82
+Training start robustness subset,start,clean,all,all,0,20,0.0
+Training start robustness subset,trained,clean,all,all,15,20,0.75
+Training start robustness subset,start,perturbed,all,all,0,20,0.0
+Training start robustness subset,trained,perturbed,all,all,12,20,0.6
