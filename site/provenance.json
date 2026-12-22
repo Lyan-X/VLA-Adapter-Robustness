@@ -1,0 +1,88 @@
+{
+  "release": "af9a9c1a97426f45314be6f769483d04f95290c8",
+  "repository": "https://github.com/Lyan-X/VLA-Adapter-Robustness",
+  "sources": [
+    {
+      "path": "README.md",
+      "git_blob": "09ca0ab2103fd92573a0ceef9a7f2a45b91f3923",
+      "sha256": "e511c54354a740dbb7afc1f3ca6b33a4a73342ed89607abea327030d9c1eea47"
+    },
+    {
+      "path": "CITATION.cff",
+      "git_blob": "6fc4343446155aefac61d751a9c4b8c95bbbd9a1",
+      "sha256": "48bdecbdf438039f5a9663cf066280522478360fe9d3814c43be34a1a58adbfc"
+    },
+    {
+      "path": "LICENSE_REVIEW.md",
+      "git_blob": "d978f67982c9a819b3f27fbe47bfc23b8c6875bf",
+      "sha256": "b255358ac12e5780fd8dfc0e505f26ec83431f8ea4fd11c7cc8bdf7e00a0cb7d"
+    },
+    {
+      "path": "ASSET_LICENSES.csv",
+      "git_blob": "948db570e4817ca26d0662575789cc7cef632c78",
+      "sha256": "b0e0e11149ec11af107f6adae4fdda056e8b97e0675037037369e9509ae599eb"
+    },
+    {
+      "path": "docs/architecture.md",
+      "git_blob": "8c5ed29b282a665934bcc7eb6713845d41033e55",
+      "sha256": "1343b5a5a37f2b953690b5df1017b2afdb0117186de0d1aad62c9046c78933d8"
+    },
+    {
+      "path": "docs/augmentation.md",
+      "git_blob": "7a4a30761c576e4510ac2f377bac3f90f2403645",
+      "sha256": "9a6760cba4ea939dea1d3a81bfb3ccaf89641a3fc6c24df3b92798f0004f3b08"
+    },
+    {
+      "path": "docs/evaluation.md",
+      "git_blob": "9b1487b1cb3eb0b6814a1cdeee1ee60ac2ebc1bb",
+      "sha256": "d8c05610faa5e0b8b899cca7233e09c1159d036f11e83ea54dadbeebf9301b81"
+    },
+    {
+      "path": "configs/augmentation/branches.json",
+      "git_blob": "1a4661a636218bc6d5ce69ce0af68b3d6f110cb5",
+      "sha256": "75aca255431bbf182a8e7216940e303f9e1b1305b8b0784f2a9cb8f119d2f428"
+    },
+    {
+      "path": "results/statistics/rates.csv",
+      "git_blob": "a7f5607f716a14bd647becfc59a2c492c1139bdf",
+      "sha256": "ee4c58fcd909c2f58631fb5f8837d078764aebfa7484631aad9345e088785c08"
+    },
+    {
+      "path": "results/statistics/effects.json",
+      "git_blob": "8859b4b522a5498cfd7db55c79fe23f305305979",
+      "sha256": "7b8cf3e4397f5ba4d573582683123657ab0a24f93c103715e8a0fa816b64a6bb"
+    },
+    {
+      "path": "results/summary/episodes.csv",
+      "git_blob": "0cc26134fa7c8e42708a21f6b26401d8784748d0",
+      "sha256": "752aa82a5b42268f1a27cad70359206263fd07019a59d208c7f0bfa8b15b7066"
+    }
+  ],
+  "rateRowKeys": [
+    "S0|C0|10000|Spatial-Final",
+    "S0|C0|10000|Plus-Final",
+    "S0|C1|10000|Spatial-Final",
+    "S0|C1|10000|Plus-Final",
+    "S0|C2|10000|Spatial-Final",
+    "S0|C2|10000|Plus-Final",
+    "S1|C0|10000|Spatial-Final",
+    "S1|C0|10000|Plus-Final",
+    "S1|C1|10000|Spatial-Final",
+    "S1|C1|10000|Plus-Final",
+    "S1|G|10000|Spatial-Final",
+    "S1|G|10000|Plus-Final",
+    "S1|C2|10000|Spatial-Final",
+    "S1|C2|10000|Plus-Final"
+  ],
+  "effectRowKeys": [
+    "s0_10k_C1_minus_C0_Plus-Final",
+    "s1_10000_C1_minus_C0_Plus-Final"
+  ],
+  "template": {
+    "repository": "https://github.com/nerfies/nerfies.github.io",
+    "commit": "657409a62d59a93163872c0e4921cf651b987810",
+    "indexBlob": "373119fe36eab45c641fb38fd1f049a31a3df82a",
+    "styleBlob": "21076ef552588e5831c9e503067762142cb7c9c0",
+    "license": "CC BY-SA 4.0"
+  }
+}

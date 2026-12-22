@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent VLA-Adapter reproduction and multi-camera robustness study in LIBERO simulation.">
+  <meta property="og:title" content="VLA-Adapter Robustness">
+  <meta property="og:description" content="A reproducible study of policy rankings under visual perturbations in LIBERO.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lyan-x.github.io/VLA-Adapter-Robustness/">
+  <meta property="og:image" content="https://lyan-x.github.io/VLA-Adapter-Robustness/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="S1 Spatial-Final and Plus-Final policy ranking comparison">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+  <title>VLA-Adapter Robustness</title>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="topbar">
+    <nav aria-label="Page navigation" class="top-nav">
+      <a href="#overview" data-i18n="navOverview">Overview</a><span aria-hidden="true">·</span>
+      <a href="#results" data-i18n="navResults">Results</a><span aria-hidden="true">·</span>
+      <a href="#reproduce" data-i18n="navReproduce">Reproduce</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="overview" class="hero publication-header" aria-labelledby="page-title">
+      <div class="hero-body">
+        <h1 id="page-title" class="publication-title">VLA-Adapter Robustness</h1>
+        <p class="hero-question" data-i18n="question">Does the best policy keep its lead under perturbations?</p>
+        <p class="publication-authors"><a href="https://github.com/Lyan-X">Lyan-X</a></p>
+        <p class="hero-subtitle" data-i18n="subtitle">Independent reproduction study · LIBERO simulation</p>
+        <div class="publication-links" aria-label="Project links">
+          <span class="link-block"><a class="pill" href="https://github.com/Lyan-X/VLA-Adapter-Robustness" data-i18n="code">Code</a></span>
+          <span class="link-block"><a class="pill" href="https://github.com/Lyan-X/VLA-Adapter-Robustness/releases/tag/v1.0.1">Release v1.0.1</a></span>
+          <span class="link-block"><a class="pill" href="#results" data-i18n="results">Results</a></span>
+          <span class="link-block"><a class="pill" href="#reproduce" data-i18n="reproduce">Reproduce</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaser" class="teaser wide" aria-labelledby="teaser-title">
+      <div class="teaser-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow" data-i18n="teaserKicker">INTERACTIVE RESULT</p>
+            <h2 id="teaser-title" data-i18n="teaserS1">Same policies, different rankings</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="Continuation seed">
+            <button type="button" data-seed="S0" aria-pressed="false">S0</button>
+            <button type="button" data-seed="S1" aria-pressed="true">S1</button>
+          </div>
+        </div>
+        <!-- BEGIN CHART -->
+<div data-seed-panel="S0" hidden><div class="wide-chart"><svg class="plot wide-plot" viewBox="0 0 900 364" role="group" aria-label="Success rate comparison"><text x="190" y="21" text-anchor="middle" class="plot-heading">Spatial-Final</text><text x="710" y="21" text-anchor="middle" class="plot-heading">Plus-Final</text><text x="190" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes400">400 episodes</text><text x="710" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes300">300 episodes</text><path d="M190 310.00 H710" class="grid-line"/><text x="450" y="304.00" text-anchor="middle" class="axis-label">70%</text><path d="M190 228.00 H710" class="grid-line"/><text x="450" y="222.00" text-anchor="middle" class="axis-label">80%</text><path d="M190 146.00 H710" class="grid-line"/><text x="450" y="140.00" text-anchor="middle" class="axis-label">90%</text><path d="M190 64.00 H710" class="grid-line"/><text x="450" y="58.00" text-anchor="middle" class="axis-label">100%</text><path d="M190 285.40 L710 320.93" fill="none" stroke="#b34d23" stroke-width="3.2" stroke-dasharray="8 5"/><path d="M190 113.20 L710 203.40" fill="none" stroke="#09796f" stroke-width="3.2"/><path d="M178 95.20 L186 113.20" stroke="#09796f" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 376/400 (94.00%)"><title>C1 · Spatial-Final · 376/400 (94.00%)</title><circle cx="190.00" cy="113.20" r="13" fill="transparent"/><circle cx="190.00" cy="113.20" r="5.5" fill="#09796f"/><text x="175" y="100.19999999999999" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">C1 94.00%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 249/300 (83.00%)"><title>C1 · Plus-Final · 249/300 (83.00%)</title><circle cx="710.00" cy="203.40" r="13" fill="transparent"/><circle cx="710.00" cy="203.40" r="5.5" fill="#09796f"/><text x="728" y="208.39999999999998" text-anchor="start" fill="#09796f" font-size="15" font-weight="650">C1 83.00%</text></g><path d="M178 297.40 L186 285.40" stroke="#b34d23" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 292/400 (73.00%)"><title>C2 · Spatial-Final · 292/400 (73.00%)</title><circle cx="190.00" cy="285.40" r="13" fill="transparent"/><rect x="185.00" y="280.40" width="10" height="10" rx="1" fill="#b34d23"/><text x="175" y="302.4" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">C2 73.00%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 206/300 (68.67%)"><title>C2 · Plus-Final · 206/300 (68.67%)</title><circle cx="710.00" cy="320.93" r="13" fill="transparent"/><rect x="705.00" y="315.93" width="10" height="10" rx="1" fill="#b34d23"/><text x="728" y="325.9333333333333" text-anchor="start" fill="#b34d23" font-size="15" font-weight="650">C2 68.67%</text></g></svg></div><div class="narrow-chart"><svg class="plot narrow-plot" viewBox="0 0 360 262" role="group" aria-label="Success rate comparison"><path d="M52.0 32 V224" class="grid-line"/><text x="52.0" y="244" text-anchor="middle" class="axis-label">70%</text><path d="M127.0 32 V224" class="grid-line"/><text x="127.0" y="244" text-anchor="middle" class="axis-label">80%</text><path d="M202.0 32 V224" class="grid-line"/><text x="202.0" y="244" text-anchor="middle" class="axis-label">90%</text><path d="M277.0 32 V224" class="grid-line"/><text x="277.0" y="244" text-anchor="middle" class="axis-label">100%</text><text x="8" y="32" class="plot-heading">Spatial-Final</text><text x="8" y="68" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 376/400 (94.00%)"><title>C1 · Spatial-Final · 376/400 (94.00%)</title><circle cx="232.00" cy="63.00" r="13" fill="transparent"/><circle cx="232.00" cy="63.00" r="5.5" fill="#09796f"/><text x="357" y="68" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">94.00%</text></g><text x="8" y="99" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 292/400 (73.00%)"><title>C2 · Spatial-Final · 292/400 (73.00%)</title><circle cx="74.50" cy="94.00" r="13" fill="transparent"/><rect x="69.50" y="89.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="99" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">73.00%</text></g><text x="8" y="132" class="plot-heading">Plus-Final</text><text x="8" y="168" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 249/300 (83.00%)"><title>C1 · Plus-Final · 249/300 (83.00%)</title><circle cx="149.50" cy="163.00" r="13" fill="transparent"/><circle cx="149.50" cy="163.00" r="5.5" fill="#09796f"/><text x="357" y="168" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">83.00%</text></g><text x="8" y="199" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 206/300 (68.67%)"><title>C2 · Plus-Final · 206/300 (68.67%)</title><circle cx="42.00" cy="194.00" r="13" fill="transparent"/><rect x="37.00" y="189.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="199" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">68.67%</text></g></svg></div></div>
+<div data-seed-panel="S1"><div class="wide-chart"><svg class="plot wide-plot" viewBox="0 0 900 364" role="group" aria-label="Success rate comparison"><text x="190" y="21" text-anchor="middle" class="plot-heading">Spatial-Final</text><text x="710" y="21" text-anchor="middle" class="plot-heading">Plus-Final</text><text x="190" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes400">400 episodes</text><text x="710" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes300">300 episodes</text><path d="M190 310.00 H710" class="grid-line"/><text x="450" y="304.00" text-anchor="middle" class="axis-label">70%</text><path d="M190 228.00 H710" class="grid-line"/><text x="450" y="222.00" text-anchor="middle" class="axis-label">80%</text><path d="M190 146.00 H710" class="grid-line"/><text x="450" y="140.00" text-anchor="middle" class="axis-label">90%</text><path d="M190 64.00 H710" class="grid-line"/><text x="450" y="58.00" text-anchor="middle" class="axis-label">100%</text><path d="M190 76.30 L710 279.93" fill="none" stroke="#b34d23" stroke-width="3.2" stroke-dasharray="8 5"/><path d="M190 90.65 L710 170.60" fill="none" stroke="#09796f" stroke-width="3.2"/><path d="M178 58.30 L186 76.30" stroke="#b34d23" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 394/400 (98.50%)"><title>C2 · Spatial-Final · 394/400 (98.50%)</title><circle cx="190.00" cy="76.30" r="13" fill="transparent"/><rect x="185.00" y="71.30" width="10" height="10" rx="1" fill="#b34d23"/><text x="175" y="63.3" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">C2 98.50%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 221/300 (73.67%)"><title>C2 · Plus-Final · 221/300 (73.67%)</title><circle cx="710.00" cy="279.93" r="13" fill="transparent"/><rect x="705.00" y="274.93" width="10" height="10" rx="1" fill="#b34d23"/><text x="728" y="284.9333333333333" text-anchor="start" fill="#b34d23" font-size="15" font-weight="650">C2 73.67%</text></g><path d="M178 102.65 L186 90.65" stroke="#09796f" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 387/400 (96.75%)"><title>C1 · Spatial-Final · 387/400 (96.75%)</title><circle cx="190.00" cy="90.65" r="13" fill="transparent"/><circle cx="190.00" cy="90.65" r="5.5" fill="#09796f"/><text x="175" y="107.65" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">C1 96.75%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 261/300 (87.00%)"><title>C1 · Plus-Final · 261/300 (87.00%)</title><circle cx="710.00" cy="170.60" r="13" fill="transparent"/><circle cx="710.00" cy="170.60" r="5.5" fill="#09796f"/><text x="728" y="175.6" text-anchor="start" fill="#09796f" font-size="15" font-weight="650">C1 87.00%</text></g></svg></div><div class="narrow-chart"><svg class="plot narrow-plot" viewBox="0 0 360 262" role="group" aria-label="Success rate comparison"><path d="M52.0 32 V224" class="grid-line"/><text x="52.0" y="244" text-anchor="middle" class="axis-label">70%</text><path d="M127.0 32 V224" class="grid-line"/><text x="127.0" y="244" text-anchor="middle" class="axis-label">80%</text><path d="M202.0 32 V224" class="grid-line"/><text x="202.0" y="244" text-anchor="middle" class="axis-label">90%</text><path d="M277.0 32 V224" class="grid-line"/><text x="277.0" y="244" text-anchor="middle" class="axis-label">100%</text><text x="8" y="32" class="plot-heading">Spatial-Final</text><text x="8" y="68" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 387/400 (96.75%)"><title>C1 · Spatial-Final · 387/400 (96.75%)</title><circle cx="252.62" cy="63.00" r="13" fill="transparent"/><circle cx="252.62" cy="63.00" r="5.5" fill="#09796f"/><text x="357" y="68" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">96.75%</text></g><text x="8" y="99" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 394/400 (98.50%)"><title>C2 · Spatial-Final · 394/400 (98.50%)</title><circle cx="265.75" cy="94.00" r="13" fill="transparent"/><rect x="260.75" y="89.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="99" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">98.50%</text></g><text x="8" y="132" class="plot-heading">Plus-Final</text><text x="8" y="168" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 261/300 (87.00%)"><title>C1 · Plus-Final · 261/300 (87.00%)</title><circle cx="179.50" cy="163.00" r="13" fill="transparent"/><circle cx="179.50" cy="163.00" r="5.5" fill="#09796f"/><text x="357" y="168" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">87.00%</text></g><text x="8" y="199" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 221/300 (73.67%)"><title>C2 · Plus-Final · 221/300 (73.67%)</title><circle cx="79.50" cy="194.00" r="13" fill="transparent"/><rect x="74.50" y="189.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="199" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">73.67%</text></g></svg></div></div>
+<!-- END CHART -->
+        <div class="point-detail" id="point-detail" aria-live="polite">
+          C1 · Plus-Final — 261/300 (87.00%)
+        </div>
+        <p class="figure-note" data-i18n="chartNote">Success rate · 10k updates. Lines, where shown, connect summary values for the same policy. Select a point for its count.</p>
+      </div>
+      <div class="teaser-reading">
+        <p id="teaser-verdict" class="verdict" data-i18n="verdictS1">The ranking flips.</p>
+        <p id="teaser-explanation" data-i18n="explainS1">C2 leads C1 by 1.75 points on Spatial. C1 leads C2 by 13.33 points on the Plus subset.</p>
+        <p class="muted" data-i18n="chartLimit">The reversal appears in S1 only. This compares complete C1 and C2 recipes. Crop and random-stream differences limit causal attribution.</p>
+        <div class="seed-summary">
+          <span data-i18n="summaryS0">S0 · C1 leads C2 on both sets</span>
+          <span data-i18n="summaryS1">S1 · the C1/C2 ranking reverses</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="abstract" class="section prose" aria-labelledby="abstract-title">
+      <p class="eyebrow" data-i18n="abstractKicker">01 / STUDY</p>
+      <h2 id="abstract-title" data-i18n="abstractTitle">Abstract</h2>
+      <p data-i18n="abstractText">A policy that leads in a standard simulation can lose its lead when visual conditions change. We reproduced a VLA-Adapter policy on LIBERO and compared four fine-tuning recipes for two camera views. Two continuation seeds share a 3,000-update starting checkpoint and each continue for 7,000 updates. We evaluate the resulting policies on Spatial-Final and a fixed Spatial perturbation subset of LIBERO-Plus. The observed ranking depends on the continuation seed and evaluation set. These simulation results leave full LIBERO-Plus and real-robot performance open.</p>
+    </section>
+
+    <section id="method" class="section wide" aria-labelledby="method-title">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-i18n="methodKicker">02 / METHOD</p>
+        <h2 id="method-title" data-i18n="cameraTitle">What do the two cameras share?</h2>
+        <p data-i18n="cameraIntro">The training recipes vary how the fixed camera and wrist camera sample photometric augmentation. Select a recipe to inspect its gate and color parameters.</p>
+      </div>
+      <div class="method-panel">
+        <div class="panel-header">
+          <h3 data-i18n="augmentationTitle">Camera augmentation</h3>
+          <div class="segmented" role="group" aria-label="Augmentation recipe">
+            <button type="button" data-aug="C0" aria-pressed="false">C0</button>
+            <button type="button" data-aug="C1" aria-pressed="true">C1</button>
+            <button type="button" data-aug="G" aria-pressed="false">G</button>
+            <button type="button" data-aug="C2" aria-pressed="false">C2</button>
+          </div>
+        </div>
+        <div class="camera-grid">
+          <figure class="camera-view">
+            <svg class="camera-scene" viewBox="0 0 320 175" role="img" aria-label="Conceptual fixed camera view of a bowl, plate and gripper">
+              <rect width="320" height="175" rx="12" fill="#e6edf1"/>
+              <path d="M15 66 L218 47 L309 131 L76 166 Z" fill="#b5c9cf" stroke="#839da5" stroke-width="2"/>
+              <path d="M28 72 L87 159 M72 68 L129 152 M118 64 L173 144 M163 59 L218 138 M207 54 L263 131" stroke="#a3b9c0" fill="none"/>
+              <ellipse cx="239" cy="112" rx="44" ry="19" fill="#f8fafb" stroke="#708c98" stroke-width="2"/>
+              <ellipse cx="239" cy="111" rx="34" ry="13" fill="#d9e5e9" stroke="#91a8b0"/>
+              <path d="M72 105 Q75 135 107 139 Q138 139 143 104Z" fill="#547e91" stroke="#456777" stroke-width="2"/>
+              <ellipse cx="107" cy="104" rx="35" ry="12" fill="#385d71" stroke="#456777" stroke-width="2"/>
+              <path d="M244 14 L204 22 L171 49 L119 53 L111 82" stroke="#8799a5" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="172" cy="48" r="8" fill="#586b77"/>
+              <path d="M98 97 L98 82 L119 81 L119 96" stroke="#394b55" stroke-width="6" stroke-linecap="round" fill="none"/>
+            </svg>
+            <figcaption><strong data-i18n="fixedCamera">Fixed camera</strong><span class="camera-label" id="fixed-label">Gate g1 · Color θ1</span></figcaption>
+          </figure>
+          <figure class="camera-view">
+            <svg class="camera-scene" viewBox="0 0 320 175" role="img" aria-label="Conceptual wrist camera view of a bowl, plate and gripper">
+              <rect width="320" height="175" rx="12" fill="#e6edf1"/>
+              <path d="M0 28 L320 15 V175 H0Z" fill="#b5c9cf"/>
+              <path d="M0 58 L320 46 M0 97 L320 84 M0 138 L320 125 M52 25 L42 175 M112 22 L109 175 M174 20 L180 175 M236 17 L251 175" fill="none" stroke="#a3b9c0"/>
+              <ellipse cx="251" cy="59" rx="34" ry="25" fill="#f8fafb" stroke="#708c98" stroke-width="2"/>
+              <ellipse cx="251" cy="59" rx="26" ry="18" fill="#d9e5e9" stroke="#91a8b0"/>
+              <ellipse cx="151" cy="104" rx="48" ry="36" fill="#547e91" stroke="#456777" stroke-width="2"/>
+              <ellipse cx="151" cy="102" rx="38" ry="27" fill="#385d71" stroke="#456777" stroke-width="2"/>
+              <path d="M0 68 L39 68 L64 83 L64 114 L38 128 L0 128Z M320 92 L286 92 L253 101 L253 130 L286 139 L320 139Z" fill="#657987" stroke="#455a67" stroke-width="3"/>
+              <path d="M64 84 L82 87 L86 111 L64 114 M253 101 L237 105 L234 124 L253 130" fill="#344a56"/>
+            </svg>
+            <figcaption><strong data-i18n="wristCamera">Wrist camera</strong><span class="camera-label" id="wrist-label">Gate g1 · Color θ1</span></figcaption>
+          </figure>
+        </div>
+        <div class="sharing-map" id="sharing-map" aria-label="Parameter sharing between cameras">
+          <span></span><strong data-i18n="fixedCamera">Fixed camera</strong><span></span><strong data-i18n="wristCamera">Wrist camera</strong>
+          <span data-i18n="gateLabel">Gate</span><span class="map-node" id="gate-fixed">g1</span>
+          <span class="connection" id="gate-connection" data-shared="true" aria-hidden="true"></span><span class="map-node" id="gate-wrist">g1</span>
+          <span data-i18n="colorLabel">Color</span><span class="map-node" id="color-fixed">θ1</span>
+          <span class="connection" id="color-connection" data-shared="true" aria-hidden="true"></span><span class="map-node" id="color-wrist">θ1</span>
+        </div>
+        <div class="relationship" aria-live="polite">
+          <p class="relationship-title" id="aug-title" data-i18n="augC1Title">Shared gate · shared color</p>
+          <p id="aug-description" data-i18n="augC1">Both views use the same sampled gate and color parameters.</p>
+          <p class="muted" id="sample-description">Illustrative sample: both views augmented with θ1.</p>
+          <button type="button" class="text-button" id="resample" data-i18n="resample">Sample schematic again</button>
+        </div>
+        <p class="figure-note" data-i18n="conceptNote">Conceptual illustration · not a simulation sample. Independent draws can coincide. The example illustrates sampling, not measured images.</p>
+      </div>
+      <div class="prose method-notes">
+        <p data-i18n="recipeReference">C0 uses the upstream transform. C1 shares the gate and color parameters. G shares the gate and samples color separately. C2 samples both independently. The explicit gate probability is 0.8. Brightness and contrast range from 0.8 to 1.2, saturation from 0.85 to 1.15, and hue from −0.03 to 0.03.</p>
+        <p data-i18n="cropNote">The explicit recipes crop before color adjustments. C0 retains the upstream transform. Audited crops and resumed random streams differ across some branches, which limits attribution to any one mechanism. Each policy input uses one frame per camera.</p>
+        <p><a href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/docs/augmentation.md" data-i18n="augmentationSource">Read the augmentation audit</a></p>
+      </div>
+      <div class="architecture">
+        <div class="section-intro prose">
+          <p class="eyebrow" data-i18n="architectureKicker">MODEL INTERFACE</p>
+          <h3 data-i18n="architectureTitle">From observation to action</h3>
+          <p data-i18n="architectureIntro">Explore the interfaces used in the audited Spatial-Pro configuration.</p>
+        </div>
+        <div class="architecture-flow" role="group" aria-label="Model interface">
+          <button type="button" data-module="input" aria-pressed="true"><span data-i18n="inputModule">Inputs</span><small data-i18n="inputShape">RGB · text · state</small></button>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <button type="button" data-module="vlm" aria-pressed="false"><span>VLM</span><small>24 layers · 896</small></button>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <button type="button" data-module="bridge" aria-pressed="false"><span data-i18n="bridgeModule">Bridge attention</span><small data-i18n="bridgeShape">64 queries</small></button>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <button type="button" data-module="action" aria-pressed="false"><span data-i18n="actionModule">Action head</span><small>8 × 7</small></button>
+        </div>
+        <div class="architecture-detail" aria-live="polite">
+          <p id="module-description" data-i18n="moduleInput">Two RGB views and the instruction enter the vision-language model. The 8-dimensional robot state is projected separately for the action head.</p>
+          <a id="module-source" href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/docs/architecture.md" data-i18n="moduleSource">Architecture source notes</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section wide" aria-labelledby="results-title">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-i18n="resultsKicker">03 / EVIDENCE</p>
+        <h2 id="results-title" data-i18n="resultsTitle">Results and uncertainty</h2>
+        <p data-i18n="resultsIntro">These are 10k-update continuation results on the fixed Final lists. Spatial-Final contains 400 episodes per policy. Plus-Final contains 300 episodes from a Spatial perturbation subset.</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption data-i18n="tableCaption">Final results by continuation seed and recipe</caption>
+          <thead><tr><th scope="col" data-i18n="seed">Seed</th><th scope="col" data-i18n="recipe">Recipe</th><th scope="col">Spatial-Final</th><th scope="col">Plus-Final</th></tr></thead>
+          <tbody>
+            <!-- BEGIN RESULTS -->
+<tr><th scope="row">S0</th><td>C0</td><td>304/400 · 76.00%</td><td>226/300 · 75.33%</td></tr>
+<tr><th scope="row">S0</th><td>C1</td><td>376/400 · 94.00%</td><td>249/300 · 83.00%</td></tr>
+<tr><th scope="row">S0</th><td>C2</td><td>292/400 · 73.00%</td><td>206/300 · 68.67%</td></tr>
+<tr><th scope="row">S1</th><td>C0</td><td>375/400 · 93.75%</td><td>255/300 · 85.00%</td></tr>
+<tr><th scope="row">S1</th><td>C1</td><td>387/400 · 96.75%</td><td>261/300 · 87.00%</td></tr>
+<tr><th scope="row">S1</th><td>G</td><td>393/400 · 98.25%</td><td>249/300 · 83.00%</td></tr>
+<tr><th scope="row">S1</th><td>C2</td><td>394/400 · 98.50%</td><td>221/300 · 73.67%</td></tr>
+<tr class="unmeasured"><th scope="row">S0</th><td>G</td><td data-i18n="notEvaluated">Not evaluated</td><td data-i18n="notEvaluated">Not evaluated</td></tr>
+<!-- END RESULTS -->
+          </tbody>
+        </table>
+      </div>
+      <div class="uncertainty">
+        <div class="prose">
+          <h3 data-i18n="uncertaintyTitle">C1 − C0 on Plus-Final</h3>
+          <p data-i18n="uncertaintyIntro">The paired episode bootstrap and the task-cluster bootstrap answer different uncertainty questions. Both task-cluster intervals cross zero.</p>
+        </div>
+        <div class="interval-wrap">
+          <!-- BEGIN INTERVALS -->
+<svg class="interval-plot" viewBox="0 0 360 174" role="img" aria-label="Paired episode and task cluster intervals, percentage points"><path d="M62.0 15 V136" class="grid-line"/><text x="62.0" y="156" text-anchor="middle" class="axis-label">-10</text><path d="M156.0 15 V136" class="zero-line"/><text x="156.0" y="156" text-anchor="middle" class="axis-label">+0</text><path d="M250.0 15 V136" class="grid-line"/><text x="250.0" y="156" text-anchor="middle" class="axis-label">+10</text><path d="M344.0 15 V136" class="grid-line"/><text x="344.0" y="156" text-anchor="middle" class="axis-label">+20</text><text x="5" y="52" class="plot-heading">S0</text><path d="M140.3 55 H318.9" stroke="#64748b" stroke-width="3" stroke-dasharray="4 3"/><circle cx="228.1" cy="55" r="3.5" fill="#64748b"/><path d="M181.1 41 H275.1" stroke="#09796f" stroke-width="3"/><circle cx="228.1" cy="41" r="3.5" fill="#09796f"/><text x="5" y="109" class="plot-heading">S1</text><path d="M109.0 112 H256.3" stroke="#64748b" stroke-width="3" stroke-dasharray="4 3"/><circle cx="174.8" cy="112" r="3.5" fill="#64748b"/><path d="M140.3 98 H212.4" stroke="#09796f" stroke-width="3"/><circle cx="174.8" cy="98" r="3.5" fill="#09796f"/></svg>
+<!-- END INTERVALS -->
+          <div class="interval-legend">
+            <span><i class="legend-line episode"></i><span data-i18n="episodeInterval">Paired episode 95% interval</span></span>
+            <span><i class="legend-line cluster"></i><span data-i18n="clusterInterval">Task-cluster 95% interval</span></span>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table class="interval-table">
+            <caption data-i18n="intervalTableCaption">Differences and intervals in percentage points</caption>
+            <thead><tr><th scope="col" data-i18n="seed">Seed</th><th scope="col" data-i18n="difference">Difference</th><th scope="col" data-i18n="episodeShort">Episode CI</th><th scope="col" data-i18n="clusterShort">Task-cluster CI</th></tr></thead>
+            <tbody>
+              <!-- BEGIN UNCERTAINTY -->
+<tr><th scope="row">S0</th><td>+7.67</td><td>[+2.67, +12.67]</td><td>[−1.67, +17.33]</td></tr>
+<tr><th scope="row">S1</th><td>+2.00</td><td>[−1.67, +6.00]</td><td>[−5.00, +10.67]</td></tr>
+<!-- END UNCERTAINTY -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="prose method-notes">
+        <p data-i18n="scopeNote">The release contains 9,600 historical episode records and 53 statistical comparisons. The seeds share a 3k starting checkpoint, and fixed lists have historical exposure. Directional agreement does not establish stability across independent training runs. C1 − C0 compares whole recipes.</p>
+        <p class="source-links">
+          <a href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/results/statistics/rates.csv" data-i18n="ratesSource">Rate table</a>
+          <a href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/results/statistics/effects.json" data-i18n="effectsSource">Paired comparisons</a>
+          <a href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/docs/evaluation.md" data-i18n="protocolSource">Evaluation protocol</a>
+          <a href="./provenance.json" data-i18n="provenanceSource">Data provenance</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="reproduce" class="section prose" aria-labelledby="reproduce-title">
+      <p class="eyebrow" data-i18n="reproduceKicker">04 / REPRODUCE</p>
+      <h2 id="reproduce-title" data-i18n="reproduceTitle">Recompute the statistics</h2>
+      <p data-i18n="reproduceIntro">From the v1.0.1 repository, install the analysis dependencies in an isolated environment and verify the released files. The final command checks the released episode records against the reference comparisons.</p>
+      <pre class="command-block"><code>git clone --branch v1.0.1 https://github.com/Lyan-X/VLA-Adapter-Robustness.git
+cd VLA-Adapter-Robustness
+python -m pip install -r requirements-analysis.txt
+python scripts/verify_release.py --strict
+python scripts/reproduce_results.py
+python -m unittest discover -s tests -v</code></pre>
+      <p class="muted" data-i18n="expectedOutput">Expected verification includes 9,600 episode records and 53 comparisons. CPU statistics can be recomputed from released records. Model inference and training require separately obtained weights, data, assets and upstream environments.</p>
+      <p><a href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/docs/reproducibility.md" data-i18n="reproSource">Full reproduction guide</a></p>
+    </section>
+
+    <section id="citation" class="section prose" aria-labelledby="citation-title">
+      <p class="eyebrow" data-i18n="citationKicker">05 / CITATION</p>
+      <div class="panel-header">
+        <h2 id="citation-title" data-i18n="citationTitle">Citation</h2>
+        <button type="button" class="text-button copy-button" id="copy-citation" data-i18n="copyCitation">Copy citation</button>
+      </div>
+      <p data-i18n="citationIntro">Cite the released software and the upstream model and benchmark papers used in your work.</p>
+      <!-- BEGIN CITATION -->
+<pre class="citation-block"><code id="citation-text">@software{vla_adapter_robustness_2026,
+  author = {{VLA-Adapter Robustness contributors}},
+  title = {VLA-Adapter Robustness: Reproduction, Fine-Tuning and Multi-Camera Augmentation Analysis on LIBERO},
+  version = {1.0.1},
+  year = {2026},
+  url = {https://github.com/Lyan-X/VLA-Adapter-Robustness}
+}</code></pre>
+<!-- END CITATION -->
+      <p id="copy-status" class="muted" role="status"></p>
+      <p class="source-links">
+        <a href="https://github.com/Lyan-X/VLA-Adapter-Robustness/blob/v1.0.1/CITATION.cff">CITATION.cff</a>
+        <a href="https://arxiv.org/abs/2509.09372">VLA-Adapter</a>
+        <a href="https://arxiv.org/abs/2306.03310">LIBERO</a>
+        <a href="https://arxiv.org/abs/2510.13626">LIBERO-Plus</a>
+      </p>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="prose">
+      <p data-i18n-html="credits">Website template adapted from <a href="https://nerfies.github.io/">Nerfies</a> by Keunhong Park et al. Layout and interactions were modified for this study. The adapted template is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+      <p><a href="https://github.com/nerfies/nerfies.github.io/tree/657409a62d59a93163872c0e4921cf651b987810" data-i18n="templateSource">Pinned template source</a> · <a href="./LICENSES.md" data-i18n="licenses">Licenses and credits</a></p>
+    </div>
+  </footer>
+  <noscript>
+    <style>.language-switch, .segmented, .text-button, .architecture-flow { display: none !important; }</style>
+    <p class="prose">The static page shows S1 and C1. The complete result table and method description remain available above.</p>
+  </noscript>
+</body>
+</html>
