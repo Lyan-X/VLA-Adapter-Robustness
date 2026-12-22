@@ -11,11 +11,19 @@
   <meta property="og:image" content="https://lyan-x.github.io/VLA-Adapter-Robustness/share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="S1 Spatial-Final and Plus-Final policy ranking comparison">
+  <meta property="og:image:alt" content="VLA-Adapter simulation research overview">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./showcase.css">
+  <link rel="stylesheet" href="./real-showcase.css">
+  <link rel="stylesheet" href="./visual-ui.css">
   <script defer src="./data.js"></script>
   <script defer src="./app.js"></script>
+  <script defer src="./showcase-data.js"></script>
+  <script defer src="./showcase.js"></script>
+  <script defer src="./real-data.js"></script>
+  <script defer src="./real-showcase.js"></script>
+  <script defer src="./visual-ui.js"></script>
   <title>VLA-Adapter Robustness</title>
 </head>
 <body>
@@ -23,6 +31,8 @@
   <header class="topbar">
     <nav aria-label="Page navigation" class="top-nav">
       <a href="#overview" data-i18n="navOverview">Overview</a><span aria-hidden="true">·</span>
+      <a href="#gallery" data-en="Gallery" data-zh="场景">Gallery</a><span aria-hidden="true">·</span>
+      <a href="#actual-comparison" data-en="Compare" data-zh="对照">Compare</a><span aria-hidden="true">·</span>
       <a href="#results" data-i18n="navResults">Results</a><span aria-hidden="true">·</span>
       <a href="#reproduce" data-i18n="navReproduce">Reproduce</a>
     </nav>
@@ -47,36 +57,15 @@
       </div>
     </section>
 
-    <section id="teaser" class="teaser wide" aria-labelledby="teaser-title">
-      <div class="teaser-panel">
-        <div class="panel-header">
-          <div>
-            <p class="eyebrow" data-i18n="teaserKicker">INTERACTIVE RESULT</p>
-            <h2 id="teaser-title" data-i18n="teaserS1">Same policies, different rankings</h2>
-          </div>
-          <div class="segmented" role="group" aria-label="Continuation seed">
-            <button type="button" data-seed="S0" aria-pressed="false">S0</button>
-            <button type="button" data-seed="S1" aria-pressed="true">S1</button>
-          </div>
-        </div>
-        <!-- BEGIN CHART -->
-<div data-seed-panel="S0" hidden><div class="wide-chart"><svg class="plot wide-plot" viewBox="0 0 900 364" role="group" aria-label="Success rate comparison"><text x="190" y="21" text-anchor="middle" class="plot-heading">Spatial-Final</text><text x="710" y="21" text-anchor="middle" class="plot-heading">Plus-Final</text><text x="190" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes400">400 episodes</text><text x="710" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes300">300 episodes</text><path d="M190 310.00 H710" class="grid-line"/><text x="450" y="304.00" text-anchor="middle" class="axis-label">70%</text><path d="M190 228.00 H710" class="grid-line"/><text x="450" y="222.00" text-anchor="middle" class="axis-label">80%</text><path d="M190 146.00 H710" class="grid-line"/><text x="450" y="140.00" text-anchor="middle" class="axis-label">90%</text><path d="M190 64.00 H710" class="grid-line"/><text x="450" y="58.00" text-anchor="middle" class="axis-label">100%</text><path d="M190 285.40 L710 320.93" fill="none" stroke="#b34d23" stroke-width="3.2" stroke-dasharray="8 5"/><path d="M190 113.20 L710 203.40" fill="none" stroke="#09796f" stroke-width="3.2"/><path d="M178 95.20 L186 113.20" stroke="#09796f" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 376/400 (94.00%)"><title>C1 · Spatial-Final · 376/400 (94.00%)</title><circle cx="190.00" cy="113.20" r="13" fill="transparent"/><circle cx="190.00" cy="113.20" r="5.5" fill="#09796f"/><text x="175" y="100.19999999999999" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">C1 94.00%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 249/300 (83.00%)"><title>C1 · Plus-Final · 249/300 (83.00%)</title><circle cx="710.00" cy="203.40" r="13" fill="transparent"/><circle cx="710.00" cy="203.40" r="5.5" fill="#09796f"/><text x="728" y="208.39999999999998" text-anchor="start" fill="#09796f" font-size="15" font-weight="650">C1 83.00%</text></g><path d="M178 297.40 L186 285.40" stroke="#b34d23" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 292/400 (73.00%)"><title>C2 · Spatial-Final · 292/400 (73.00%)</title><circle cx="190.00" cy="285.40" r="13" fill="transparent"/><rect x="185.00" y="280.40" width="10" height="10" rx="1" fill="#b34d23"/><text x="175" y="302.4" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">C2 73.00%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 206/300 (68.67%)"><title>C2 · Plus-Final · 206/300 (68.67%)</title><circle cx="710.00" cy="320.93" r="13" fill="transparent"/><rect x="705.00" y="315.93" width="10" height="10" rx="1" fill="#b34d23"/><text x="728" y="325.9333333333333" text-anchor="start" fill="#b34d23" font-size="15" font-weight="650">C2 68.67%</text></g></svg></div><div class="narrow-chart"><svg class="plot narrow-plot" viewBox="0 0 360 262" role="group" aria-label="Success rate comparison"><path d="M52.0 32 V224" class="grid-line"/><text x="52.0" y="244" text-anchor="middle" class="axis-label">70%</text><path d="M127.0 32 V224" class="grid-line"/><text x="127.0" y="244" text-anchor="middle" class="axis-label">80%</text><path d="M202.0 32 V224" class="grid-line"/><text x="202.0" y="244" text-anchor="middle" class="axis-label">90%</text><path d="M277.0 32 V224" class="grid-line"/><text x="277.0" y="244" text-anchor="middle" class="axis-label">100%</text><text x="8" y="32" class="plot-heading">Spatial-Final</text><text x="8" y="68" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 376/400 (94.00%)"><title>C1 · Spatial-Final · 376/400 (94.00%)</title><circle cx="232.00" cy="63.00" r="13" fill="transparent"/><circle cx="232.00" cy="63.00" r="5.5" fill="#09796f"/><text x="357" y="68" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">94.00%</text></g><text x="8" y="99" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 292/400 (73.00%)"><title>C2 · Spatial-Final · 292/400 (73.00%)</title><circle cx="74.50" cy="94.00" r="13" fill="transparent"/><rect x="69.50" y="89.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="99" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">73.00%</text></g><text x="8" y="132" class="plot-heading">Plus-Final</text><text x="8" y="168" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 249/300 (83.00%)"><title>C1 · Plus-Final · 249/300 (83.00%)</title><circle cx="149.50" cy="163.00" r="13" fill="transparent"/><circle cx="149.50" cy="163.00" r="5.5" fill="#09796f"/><text x="357" y="168" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">83.00%</text></g><text x="8" y="199" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 206/300 (68.67%)"><title>C2 · Plus-Final · 206/300 (68.67%)</title><circle cx="42.00" cy="194.00" r="13" fill="transparent"/><rect x="37.00" y="189.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="199" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">68.67%</text></g></svg></div></div>
-<div data-seed-panel="S1"><div class="wide-chart"><svg class="plot wide-plot" viewBox="0 0 900 364" role="group" aria-label="Success rate comparison"><text x="190" y="21" text-anchor="middle" class="plot-heading">Spatial-Final</text><text x="710" y="21" text-anchor="middle" class="plot-heading">Plus-Final</text><text x="190" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes400">400 episodes</text><text x="710" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes300">300 episodes</text><path d="M190 310.00 H710" class="grid-line"/><text x="450" y="304.00" text-anchor="middle" class="axis-label">70%</text><path d="M190 228.00 H710" class="grid-line"/><text x="450" y="222.00" text-anchor="middle" class="axis-label">80%</text><path d="M190 146.00 H710" class="grid-line"/><text x="450" y="140.00" text-anchor="middle" class="axis-label">90%</text><path d="M190 64.00 H710" class="grid-line"/><text x="450" y="58.00" text-anchor="middle" class="axis-label">100%</text><path d="M190 76.30 L710 279.93" fill="none" stroke="#b34d23" stroke-width="3.2" stroke-dasharray="8 5"/><path d="M190 90.65 L710 170.60" fill="none" stroke="#09796f" stroke-width="3.2"/><path d="M178 58.30 L186 76.30" stroke="#b34d23" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 394/400 (98.50%)"><title>C2 · Spatial-Final · 394/400 (98.50%)</title><circle cx="190.00" cy="76.30" r="13" fill="transparent"/><rect x="185.00" y="71.30" width="10" height="10" rx="1" fill="#b34d23"/><text x="175" y="63.3" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">C2 98.50%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 221/300 (73.67%)"><title>C2 · Plus-Final · 221/300 (73.67%)</title><circle cx="710.00" cy="279.93" r="13" fill="transparent"/><rect x="705.00" y="274.93" width="10" height="10" rx="1" fill="#b34d23"/><text x="728" y="284.9333333333333" text-anchor="start" fill="#b34d23" font-size="15" font-weight="650">C2 73.67%</text></g><path d="M178 102.65 L186 90.65" stroke="#09796f" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 387/400 (96.75%)"><title>C1 · Spatial-Final · 387/400 (96.75%)</title><circle cx="190.00" cy="90.65" r="13" fill="transparent"/><circle cx="190.00" cy="90.65" r="5.5" fill="#09796f"/><text x="175" y="107.65" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">C1 96.75%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 261/300 (87.00%)"><title>C1 · Plus-Final · 261/300 (87.00%)</title><circle cx="710.00" cy="170.60" r="13" fill="transparent"/><circle cx="710.00" cy="170.60" r="5.5" fill="#09796f"/><text x="728" y="175.6" text-anchor="start" fill="#09796f" font-size="15" font-weight="650">C1 87.00%</text></g></svg></div><div class="narrow-chart"><svg class="plot narrow-plot" viewBox="0 0 360 262" role="group" aria-label="Success rate comparison"><path d="M52.0 32 V224" class="grid-line"/><text x="52.0" y="244" text-anchor="middle" class="axis-label">70%</text><path d="M127.0 32 V224" class="grid-line"/><text x="127.0" y="244" text-anchor="middle" class="axis-label">80%</text><path d="M202.0 32 V224" class="grid-line"/><text x="202.0" y="244" text-anchor="middle" class="axis-label">90%</text><path d="M277.0 32 V224" class="grid-line"/><text x="277.0" y="244" text-anchor="middle" class="axis-label">100%</text><text x="8" y="32" class="plot-heading">Spatial-Final</text><text x="8" y="68" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 387/400 (96.75%)"><title>C1 · Spatial-Final · 387/400 (96.75%)</title><circle cx="252.62" cy="63.00" r="13" fill="transparent"/><circle cx="252.62" cy="63.00" r="5.5" fill="#09796f"/><text x="357" y="68" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">96.75%</text></g><text x="8" y="99" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 394/400 (98.50%)"><title>C2 · Spatial-Final · 394/400 (98.50%)</title><circle cx="265.75" cy="94.00" r="13" fill="transparent"/><rect x="260.75" y="89.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="99" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">98.50%</text></g><text x="8" y="132" class="plot-heading">Plus-Final</text><text x="8" y="168" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 261/300 (87.00%)"><title>C1 · Plus-Final · 261/300 (87.00%)</title><circle cx="179.50" cy="163.00" r="13" fill="transparent"/><circle cx="179.50" cy="163.00" r="5.5" fill="#09796f"/><text x="357" y="168" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">87.00%</text></g><text x="8" y="199" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 221/300 (73.67%)"><title>C2 · Plus-Final · 221/300 (73.67%)</title><circle cx="79.50" cy="194.00" r="13" fill="transparent"/><rect x="74.50" y="189.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="199" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">73.67%</text></g></svg></div></div>
-<!-- END CHART -->
-        <div class="point-detail" id="point-detail" aria-live="polite">
-          C1 · Plus-Final — 261/300 (87.00%)
-        </div>
-        <p class="figure-note" data-i18n="chartNote">Success rate · 10k updates. Lines, where shown, connect summary values for the same policy. Select a point for its count.</p>
-      </div>
-      <div class="teaser-reading">
-        <p id="teaser-verdict" class="verdict" data-i18n="verdictS1">The ranking flips.</p>
-        <p id="teaser-explanation" data-i18n="explainS1">C2 leads C1 by 1.75 points on Spatial. C1 leads C2 by 13.33 points on the Plus subset.</p>
-        <p class="muted" data-i18n="chartLimit">The reversal appears in S1 only. This compares complete C1 and C2 recipes. Crop and random-stream differences limit causal attribution.</p>
-        <div class="seed-summary">
-          <span data-i18n="summaryS0">S0 · C1 leads C2 on both sets</span>
-          <span data-i18n="summaryS1">S1 · the C1/C2 ranking reverses</span>
-        </div>
-      </div>
+    <section id="visual-teaser" class="visual-lead" aria-label="Simulation rollout">
+      <figure class="lead-figure">
+        <video id="hero-video" controls loop muted playsinline preload="metadata"
+          poster="./media/rollouts/m0.webp" src="./media/rollouts/m0.mp4"></video>
+        <figcaption><span class="media-tag" data-en="SIMULATION" data-zh="仿真">SIMULATION</span>
+          <span data-en="Spatial-Pro · LIBERO-Spatial Task 0. Actual closed-loop simulation, rendered from an independent display camera. Unreviewed scene assets are hidden and table and room textures replaced. Playback is 0.25× simulation speed."
+            data-zh="Spatial-Pro · LIBERO-Spatial 任务 0。真实闭环仿真由独立展示相机渲染。未核验的场景素材被隐藏，桌面与房间纹理已替换。以仿真速度的 0.25 倍播放。">Spatial-Pro · LIBERO-Spatial Task 0. Actual closed-loop simulation, rendered from an independent display camera. Unreviewed scene assets are hidden and table and room textures replaced. Playback is 0.25× simulation speed.</span>
+        </figcaption>
+      </figure>
     </section>
 
     <section id="abstract" class="section prose" aria-labelledby="abstract-title">
@@ -85,9 +74,211 @@
       <p data-i18n="abstractText">A policy that leads in a standard simulation can lose its lead when visual conditions change. We reproduced a VLA-Adapter policy on LIBERO and compared four fine-tuning recipes for two camera views. Two continuation seeds share a 3,000-update starting checkpoint and each continue for 7,000 updates. We evaluate the resulting policies on Spatial-Final and a fixed Spatial perturbation subset of LIBERO-Plus. The observed ranking depends on the continuation seed and evaluation set. These simulation results leave full LIBERO-Plus and real-robot performance open.</p>
     </section>
 
+
+    <section id="gallery" class="section wide showcase-section">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-en="02 / OBSERVATIONS" data-zh="02 / 观测">02 / OBSERVATIONS</p>
+        <h2 data-en="Inside the policy observation" data-zh="策略接收的观测">Inside the policy observation</h2>
+        <p data-en="The policy receives two camera views. The views below are independently rendered from the first recorded query state, with unreviewed scene assets hidden."
+          data-zh="策略接收双相机视角。下图为首次推理状态的独立渲染，隐藏了未核验的场景素材。">The policy receives two camera views. The views below are independently rendered from the first recorded query state, with unreviewed scene assets hidden.</p>
+      </div>
+      <div class="input-views">
+        <figure><img src="./media/rollouts/agent.webp" loading="lazy" alt="Masked fixed-camera policy input">
+          <figcaption data-en="Fixed camera · display-filtered render" data-zh="固定相机 · 过滤展示渲染">Fixed camera · display-filtered render</figcaption></figure>
+        <figure><img src="./media/rollouts/wrist.webp" loading="lazy" alt="Masked wrist-camera policy input">
+          <figcaption data-en="Wrist camera · display-filtered render" data-zh="腕部相机 · 过滤展示渲染">Wrist camera · display-filtered render</figcaption></figure>
+      </div>
+      <p class="figure-note" data-en="Display rendering replaces room and table textures. The policy received the original unfiltered observations."
+        data-zh="展示渲染替换了房间与桌面纹理。策略接收的是未过滤的原始观测。">Display rendering replaces room and table textures. The policy received the original unfiltered observations.</p>
+      <details class="input-detail">
+        <summary data-en="Inspect recorded policy pixels" data-zh="查看记录的策略输入像素">Inspect recorded policy pixels</summary>
+        <div class="input-views">
+          <figure><img src="./media/rollouts/agent_masked.webp" loading="lazy" alt="Masked recorded fixed-camera input"><figcaption data-en="Fixed · recorded pixels" data-zh="固定相机 · 记录像素">Fixed · recorded pixels</figcaption></figure>
+          <figure><img src="./media/rollouts/wrist_masked.webp" loading="lazy" alt="Masked recorded wrist-camera input"><figcaption data-en="Wrist · recorded pixels" data-zh="腕部相机 · 记录像素">Wrist · recorded pixels</figcaption></figure>
+        </div>
+        <p class="figure-note" data-en="Gray pixels are masked after checking the recorded input against MuJoCo segmentation."
+          data-zh="灰色像素依据 MuJoCo 分割结果遮蔽，记录输入已核对。">Gray pixels are masked after checking the recorded input against MuJoCo segmentation.</p>
+      </details>
+      <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-dialog-title">
+        <button type="button" id="gallery-close" class="dialog-close" aria-label="Close">×</button>
+        <img id="gallery-large" alt="" hidden>
+        <h3 id="gallery-dialog-title"></h3><p id="gallery-dialog-description"></p>
+        <p id="gallery-dialog-scope" class="muted"></p>
+        <button type="button" id="gallery-related" class="outline-button"></button>
+      </dialog>
+    </section>
+
+    <section id="camera-rollout" class="section wide showcase-section camera-rollout">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-en="VISUAL EVIDENCE / TWO CAMERAS" data-zh="视觉证据 / 双相机">VISUAL EVIDENCE / TWO CAMERAS</p>
+        <h2 data-en="Two views of one rollout" data-zh="同一回合的双相机视角">Two views of one rollout</h2>
+        <p data-en="Fixed camera on the left and wrist camera on the right. Both views render the same recorded simulation steps. Unreviewed assets are hidden in these display renders."
+          data-zh="左侧为固定相机，右侧为腕部相机。两路画面来自相同的仿真步。展示渲染隐藏未核验资产。">Fixed camera on the left and wrist camera on the right. Both views render the same recorded simulation steps. Unreviewed assets are hidden in these display renders.</p>
+      </div>
+      <figure>
+        <video id="camera-video" controls playsinline preload="none" poster="./media/rollouts/dual-camera.webp" src="./media/rollouts/dual-camera.mp4"></video>
+        <figcaption data-en="C1 shared augmentation · Spatial Task 0 · seed 7. Independent 512 × 512 display renders per camera, played at 0.25× simulation speed. The policy received the original observations."
+          data-zh="C1 共享增强 · Spatial 任务 0 · 种子 7。每路展示以 512 × 512 独立渲染，以仿真速度的 0.25 倍播放。策略接收原始观测。">C1 shared augmentation · Spatial Task 0 · seed 7. Independent 512 × 512 display renders per camera, played at 0.25× simulation speed. The policy received the original observations.</figcaption>
+      </figure>
+    </section>
+
+
+
+
+    <section id="lighting" class="section wide showcase-section">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-en="VISUAL EVIDENCE / LIGHTING" data-zh="视觉证据 / 光照">VISUAL EVIDENCE / LIGHTING</p>
+        <h2 data-en="One initial state, two lighting conditions" data-zh="相同初始状态下的两种光照">One initial state, two lighting conditions</h2>
+        <p data-en="The clean Spatial scene and LIBERO-Plus Light 21 use the same registered initial state. These views are rendered from the recorded first-query state with unreviewed assets hidden."
+          data-zh="标准 Spatial 场景与 LIBERO-Plus Light 21 使用同一登记初始状态。以下画面从首次推理状态独立渲染，隐藏了尚未核验的资产。">The clean Spatial scene and LIBERO-Plus Light 21 use the same registered initial state. These views are rendered from the recorded first-query state with unreviewed assets hidden.</p>
+      </div>
+      <div class="real-observation-grid">
+        <button class="visual-zoom" type="button">
+          <img src="./media/rollouts/agent.webp" loading="lazy" alt="Filtered fixed-camera render in clean Spatial">
+          <span data-en="Spatial · fixed camera" data-zh="Spatial · 固定相机">Spatial · fixed camera</span>
+        </button>
+        <button class="visual-zoom" type="button">
+          <img src="./media/rollouts/plus-light-agent.webp" loading="lazy" alt="Filtered fixed-camera render under Plus Light 21">
+          <span data-en="Plus Light 21 · fixed camera" data-zh="Plus Light 21 · 固定相机">Plus Light 21 · fixed camera</span>
+        </button>
+        <button class="visual-zoom" type="button">
+          <img src="./media/rollouts/wrist.webp" loading="lazy" alt="Filtered wrist-camera render in clean Spatial">
+          <span data-en="Spatial · wrist camera" data-zh="Spatial · 腕部相机">Spatial · wrist camera</span>
+        </button>
+        <button class="visual-zoom" type="button">
+          <img src="./media/rollouts/plus-light-wrist.webp" loading="lazy" alt="Filtered wrist-camera render under Plus Light 21">
+          <span data-en="Plus Light 21 · wrist camera" data-zh="Plus Light 21 · 腕部相机">Plus Light 21 · wrist camera</span>
+        </button>
+      </div>
+      <details class="input-detail">
+        <summary data-en="Inspect recorded input pixels for both conditions" data-zh="查看两种条件下的真实输入像素">Inspect recorded input pixels for both conditions</summary>
+        <div class="real-observation-grid">
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/agent_masked.webp" loading="lazy" alt="Recorded clean fixed-camera pixels, masked"><span data-en="Spatial · fixed input" data-zh="Spatial · 固定相机输入">Spatial · fixed input</span></button>
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/plus-agent-masked.webp" loading="lazy" alt="Recorded light-perturbed fixed-camera pixels, masked"><span data-en="Plus Light 21 · fixed input" data-zh="Plus Light 21 · 固定相机输入">Plus Light 21 · fixed input</span></button>
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/wrist_masked.webp" loading="lazy" alt="Recorded clean wrist-camera pixels, masked"><span data-en="Spatial · wrist input" data-zh="Spatial · 腕部相机输入">Spatial · wrist input</span></button>
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/plus-wrist-masked.webp" loading="lazy" alt="Recorded light-perturbed wrist-camera pixels, masked"><span data-en="Plus Light 21 · wrist input" data-zh="Plus Light 21 · 腕部相机输入">Plus Light 21 · wrist input</span></button>
+        </div>
+        <p class="figure-note" data-en="The colored pixels come from the recorded 224 × 224 policy inputs. Gray areas mask unreviewed assets. The model received the unmasked observations."
+          data-zh="彩色像素来自已记录的 224 × 224 策略输入。灰色区域遮蔽未核验资产。模型接收的是未遮蔽观测。">The colored pixels come from the recorded 224 × 224 policy inputs. Gray areas mask unreviewed assets. The model received the unmasked observations.</p>
+      </details>
+      <dialog id="visual-dialog" class="visual-dialog" aria-label="Enlarged observation">
+        <button id="visual-dialog-close" class="outline-button" type="button" data-en="Close" data-zh="关闭">Close</button>
+        <img id="visual-dialog-image" alt=""><p id="visual-dialog-caption"></p>
+      </dialog>
+    </section>
+
+    <section id="variant-observations" class="section wide showcase-section">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-en="VISUAL EVIDENCE / OTHER CONDITIONS" data-zh="视觉证据 / 其他条件">VISUAL EVIDENCE / OTHER CONDITIONS</p>
+        <h2 data-en="Camera and initial-state variations" data-zh="相机与初始状态变化">Camera and initial-state variations</h2>
+        <p data-en="These are first-query views from two different registered tasks. Each display render uses its recorded simulation state. The linked rollouts show the corresponding outcomes."
+          data-zh="以下画面来自两个不同登记任务的首次推理状态。每张展示图均从对应仿真状态渲染。可查看对应回合的实际结果。">These are first-query views from two different registered tasks. Each display render uses its recorded simulation state. The linked rollouts show the corresponding outcomes.</p>
+      </div>
+      <h3 class="variant-heading" data-en="Camera viewpoint · Task 2 · variant 658" data-zh="相机视角 · 任务 2 · 变体 658">Camera viewpoint · Task 2 · variant 658</h3>
+      <div class="real-observation-grid">
+        <button class="visual-zoom" type="button"><img src="./media/rollouts/camera-agent.webp" loading="lazy" alt="Filtered fixed camera under viewpoint variation"><span data-en="Fixed camera · display render" data-zh="固定相机 · 展示渲染">Fixed camera · display render</span></button>
+        <button class="visual-zoom" type="button"><img src="./media/rollouts/camera-wrist.webp" loading="lazy" alt="Filtered wrist camera under viewpoint variation"><span data-en="Wrist camera · display render" data-zh="腕部相机 · 展示渲染">Wrist camera · display render</span></button>
+      </div>
+      <button class="outline-button" type="button" data-jump-case="camera-658" data-en="View matching rollout" data-zh="查看对应回合">View matching rollout</button>
+      <details class="input-detail"><summary data-en="Inspect masked recorded inputs" data-zh="查看经遮蔽的记录输入">Inspect masked recorded inputs</summary>
+        <div class="real-observation-grid">
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/camera-agent-masked.webp" loading="lazy" alt="Masked fixed-camera policy pixels"><span data-en="Fixed · recorded pixels" data-zh="固定相机 · 记录像素">Fixed · recorded pixels</span></button>
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/camera-wrist-masked.webp" loading="lazy" alt="Masked wrist-camera policy pixels"><span data-en="Wrist · recorded pixels" data-zh="腕部相机 · 记录像素">Wrist · recorded pixels</span></button>
+        </div>
+      </details>
+      <h3 class="variant-heading" data-en="Robot initial state · Task 1 · variant 452" data-zh="机器人初始状态 · 任务 1 · 变体 452">Robot initial state · Task 1 · variant 452</h3>
+      <div class="real-observation-grid">
+        <button class="visual-zoom" type="button"><img src="./media/rollouts/initial-agent.webp" loading="lazy" alt="Filtered fixed camera under initial-state variation"><span data-en="Fixed camera · display render" data-zh="固定相机 · 展示渲染">Fixed camera · display render</span></button>
+        <button class="visual-zoom" type="button"><img src="./media/rollouts/initial-wrist.webp" loading="lazy" alt="Filtered wrist camera under initial-state variation"><span data-en="Wrist camera · display render" data-zh="腕部相机 · 展示渲染">Wrist camera · display render</span></button>
+      </div>
+      <button class="outline-button" type="button" data-jump-case="hard-initial" data-en="View matching rollout" data-zh="查看对应回合">View matching rollout</button>
+      <details class="input-detail"><summary data-en="Inspect masked recorded inputs" data-zh="查看经遮蔽的记录输入">Inspect masked recorded inputs</summary>
+        <div class="real-observation-grid">
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/initial-agent-masked.webp" loading="lazy" alt="Masked fixed-camera policy pixels"><span data-en="Fixed · recorded pixels" data-zh="固定相机 · 记录像素">Fixed · recorded pixels</span></button>
+          <button class="visual-zoom" type="button"><img src="./media/rollouts/initial-wrist-masked.webp" loading="lazy" alt="Masked wrist-camera policy pixels"><span data-en="Wrist · recorded pixels" data-zh="腕部相机 · 记录像素">Wrist · recorded pixels</span></button>
+        </div>
+      </details>
+    </section>
+
+    <section id="actual-comparison" class="section wide showcase-section">
+      <div class="section-intro prose">
+        <p class="eyebrow" data-en="03 / CLOSED-LOOP COMPARISON" data-zh="03 / 闭环对照">03 / CLOSED-LOOP COMPARISON</p>
+        <h2 data-en="Same task, different policies" data-zh="相同任务，不同策略">Same task, different policies</h2>
+        <p data-en="Recorded simulation runs use matched task, initial state and seed. Both views share a simulation-step timeline."
+          data-zh="闭环运行使用相同任务、初始状态及种子。双侧按仿真步同步。">Recorded simulation runs use matched task, initial state and seed. Both views share a simulation-step timeline.</p>
+      </div>
+      <div class="comparison-panel real-comparison">
+        <div id="real-case-picker" class="case-picker" role="group" aria-label="Choose a recorded pair"></div>
+        <p id="real-pair-description" class="pair-task"></p>
+        <div class="pair-grid">
+          <figure><figcaption id="real-left-label"></figcaption><video id="real-left" muted playsinline preload="none"></video><p id="real-left-status" class="muted"></p></figure>
+          <figure><figcaption id="real-right-label"></figcaption><video id="real-right" muted playsinline preload="none"></video><p id="real-right-status" class="muted"></p></figure>
+        </div>
+        <div class="pair-controls">
+          <button id="real-play" class="outline-button" type="button" data-en="Play" data-zh="播放">Play</button>
+          <button id="real-pause" class="outline-button" type="button" data-en="Pause" data-zh="暂停">Pause</button>
+          <button id="real-replay" class="outline-button" type="button" data-en="Replay" data-zh="重播">Replay</button>
+          <div class="segmented" role="group" aria-label="Playback speed">
+            <button type="button" data-real-speed=".5" aria-pressed="false">0.5×</button>
+            <button type="button" data-real-speed="1" aria-pressed="true">1×</button>
+            <button type="button" data-real-speed="2" aria-pressed="false">2×</button>
+          </div>
+        </div>
+        <label class="seek-label" for="real-seek"><span data-en="Simulation step" data-zh="仿真步">Simulation step</span><output id="real-step">0</output></label>
+        <input id="real-seek" type="range" min="0" max="1" step="1" value="0">
+        <p id="real-error" class="muted" role="status"></p>
+        <details><summary data-en="Recorded pair provenance" data-zh="配对证据来源">Recorded pair provenance</summary><p id="real-provenance" class="provenance-text"></p></details>
+      </div>
+      <p class="figure-note" data-en="Display cameras are independently rendered from live simulation state. Unreviewed visuals are hidden. Videos play at 0.25× simulation speed; the shorter run holds its last frame."
+        data-zh="独立展示相机直接渲染仿真状态，隐藏未核验素材。视频以仿真速度的 0.25 倍播放，较短的一侧结束后保留末帧。">Display cameras are independently rendered from live simulation state. Unreviewed visuals are hidden. Videos play at 0.25× simulation speed; the shorter run holds its last frame.</p>
+    </section>
+    <section id="failure-evidence" class="section wide showcase-section" hidden>
+      <div class="section-intro prose">
+        <p class="eyebrow" data-en="VISUAL EVIDENCE / FAILURES" data-zh="视觉证据 / 失败案例">VISUAL EVIDENCE / FAILURES</p>
+        <h2 data-en="Where does a rollout end?" data-zh="回合在哪里结束？">Where does a rollout end?</h2>
+        <p data-en="These recorded episodes reached the official horizon with the success predicate false. Inspect the paired videos for the observed behavior. The cause has not been established."
+          data-zh="这些已记录回合在官方步数上限时成功条件仍为假。可查看配对视频了解实际行为，失败原因尚未确定。">These recorded episodes reached the official horizon with the success predicate false. Inspect the paired videos for the observed behavior. The cause has not been established.</p>
+      </div>
+      <div id="failure-cards" class="failure-cards"></div>
+    </section>
+    <details class="legacy-traces">
+      <summary data-en="Explore historical measured end-effector trajectories" data-zh="查看历史实测末端轨迹">Explore historical measured end-effector trajectories</summary>
+    <section id="comparison" class="section wide showcase-section">
+      <div class="section-intro prose"><p class="eyebrow" data-en="03 / PAIRED TRAJECTORIES" data-zh="03 / 配对轨迹">03 / PAIRED TRAJECTORIES</p><h2 class="" data-en="Same task, different policies" data-zh="相同任务，不同策略">Same task, different policies</h2><p class="" data-en="Compare recorded end-effector trajectories for matched C1 and C2 episodes. Both panels share simulation time and a common coordinate view." data-zh="对照配对的 C1 与 C2 局末端轨迹。双面板使用相同仿真时间和坐标视角。">Compare recorded end-effector trajectories for matched C1 and C2 episodes. Both panels share simulation time and a common coordinate view.</p></div>
+      <div class="comparison-panel">
+        <div id="case-picker" class="case-picker" role="group" aria-label="Choose a matched case" data-aria-en="Choose a matched case" data-aria-zh="选择配对案例"></div>
+        <p id="pair-task" class="pair-task"></p>
+        <div class="pair-grid">
+          <figure><figcaption><strong class="c1-text">C1</strong> <span id="pair-c1-result"></span></figcaption>
+            <video id="pair-c1" muted playsinline preload="none"></video>
+            <p id="pair-c1-status" class="muted"></p></figure>
+          <figure><figcaption><strong class="c2-text">C2</strong> <span id="pair-c2-result"></span></figcaption>
+            <video id="pair-c2" muted playsinline preload="none"></video>
+            <p id="pair-c2-status" class="muted"></p></figure>
+        </div>
+        <div class="pair-controls">
+          <button type="button" id="pair-play" class="outline-button"><span class="" data-en="Play" data-zh="播放">Play</span></button>
+          <button type="button" id="pair-pause" class="outline-button"><span class="" data-en="Pause" data-zh="暂停">Pause</span></button>
+          <button type="button" id="pair-replay" class="outline-button"><span class="" data-en="Replay" data-zh="重播">Replay</span></button>
+          <div class="segmented" role="group" aria-label="Playback speed" data-aria-en="Playback speed" data-aria-zh="播放速度">
+            <button type="button" data-speed=".5" aria-pressed="false">0.5×</button>
+            <button type="button" data-speed="1" aria-pressed="true">1×</button>
+            <button type="button" data-speed="2" aria-pressed="false">2×</button>
+          </div>
+        </div>
+        <label class="seek-label" for="pair-seek"><span class="" data-en="Simulation time" data-zh="仿真时间">Simulation time</span> <output id="pair-time">0.00 s</output></label>
+        <input id="pair-seek" type="range" min="0" max="1" step=".05" value="0">
+        <p id="pair-error" class="muted" role="status"></p>
+        <details><summary><span class="" data-en="Pair provenance" data-zh="配对来源">Pair provenance</span></summary><p id="pair-provenance" class="provenance-text"></p></details>
+      </div>
+      <p class="figure-note" data-en="Trajectory visualizations · measured EEF positions only. Original logs for these cases do not contain object poses or joint angles. The shorter panel holds its final frame after it ends." data-zh="轨迹可视化 · 仅使用实测末端位置。这些原始日志未记录物体位姿或关节角。较短的一侧结束后保留最后一帧。">Trajectory visualizations · measured EEF positions only. Original logs for these cases do not contain object poses or joint angles. The shorter panel holds its final frame after it ends.</p>
+    </section>
+
+    </details>
+
     <section id="method" class="section wide" aria-labelledby="method-title">
       <div class="section-intro prose">
-        <p class="eyebrow" data-i18n="methodKicker">02 / METHOD</p>
+        <p class="eyebrow" data-i18n="methodKicker">04 / METHOD</p>
         <h2 id="method-title" data-i18n="cameraTitle">What do the two cameras share?</h2>
         <p data-i18n="cameraIntro">The training recipes vary how the fixed camera and wrist camera sample photometric augmentation. Select a recipe to inspect its gate and color parameters.</p>
       </div>
@@ -176,10 +367,41 @@
 
     <section id="results" class="section wide" aria-labelledby="results-title">
       <div class="section-intro prose">
-        <p class="eyebrow" data-i18n="resultsKicker">03 / EVIDENCE</p>
+        <p class="eyebrow" data-i18n="resultsKicker">05 / EVIDENCE</p>
         <h2 id="results-title" data-i18n="resultsTitle">Results and uncertainty</h2>
         <p data-i18n="resultsIntro">These are 10k-update continuation results on the fixed Final lists. Spatial-Final contains 400 episodes per policy. Plus-Final contains 300 episodes from a Spatial perturbation subset.</p>
       </div>
+    <section id="teaser" class="teaser results-teaser" aria-labelledby="teaser-title">
+      <div class="teaser-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow" data-i18n="teaserKicker">INTERACTIVE RESULT</p>
+            <h2 id="teaser-title" data-i18n="teaserS1">Same policies, different rankings</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="Continuation seed">
+            <button type="button" data-seed="S0" aria-pressed="false">S0</button>
+            <button type="button" data-seed="S1" aria-pressed="true">S1</button>
+          </div>
+        </div>
+        <!-- BEGIN CHART -->
+<div data-seed-panel="S0" hidden><div class="wide-chart"><svg class="plot wide-plot" viewBox="0 0 900 364" role="group" aria-label="Success rate comparison"><text x="190" y="21" text-anchor="middle" class="plot-heading">Spatial-Final</text><text x="710" y="21" text-anchor="middle" class="plot-heading">Plus-Final</text><text x="190" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes400">400 episodes</text><text x="710" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes300">300 episodes</text><path d="M190 310.00 H710" class="grid-line"/><text x="450" y="304.00" text-anchor="middle" class="axis-label">70%</text><path d="M190 228.00 H710" class="grid-line"/><text x="450" y="222.00" text-anchor="middle" class="axis-label">80%</text><path d="M190 146.00 H710" class="grid-line"/><text x="450" y="140.00" text-anchor="middle" class="axis-label">90%</text><path d="M190 64.00 H710" class="grid-line"/><text x="450" y="58.00" text-anchor="middle" class="axis-label">100%</text><path d="M190 285.40 L710 320.93" fill="none" stroke="#b34d23" stroke-width="3.2" stroke-dasharray="8 5"/><path d="M190 113.20 L710 203.40" fill="none" stroke="#09796f" stroke-width="3.2"/><path d="M178 95.20 L186 113.20" stroke="#09796f" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 376/400 (94.00%)"><title>C1 · Spatial-Final · 376/400 (94.00%)</title><circle cx="190.00" cy="113.20" r="13" fill="transparent"/><circle cx="190.00" cy="113.20" r="5.5" fill="#09796f"/><text x="175" y="100.19999999999999" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">C1 94.00%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 249/300 (83.00%)"><title>C1 · Plus-Final · 249/300 (83.00%)</title><circle cx="710.00" cy="203.40" r="13" fill="transparent"/><circle cx="710.00" cy="203.40" r="5.5" fill="#09796f"/><text x="728" y="208.39999999999998" text-anchor="start" fill="#09796f" font-size="15" font-weight="650">C1 83.00%</text></g><path d="M178 297.40 L186 285.40" stroke="#b34d23" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 292/400 (73.00%)"><title>C2 · Spatial-Final · 292/400 (73.00%)</title><circle cx="190.00" cy="285.40" r="13" fill="transparent"/><rect x="185.00" y="280.40" width="10" height="10" rx="1" fill="#b34d23"/><text x="175" y="302.4" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">C2 73.00%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 206/300 (68.67%)"><title>C2 · Plus-Final · 206/300 (68.67%)</title><circle cx="710.00" cy="320.93" r="13" fill="transparent"/><rect x="705.00" y="315.93" width="10" height="10" rx="1" fill="#b34d23"/><text x="728" y="325.9333333333333" text-anchor="start" fill="#b34d23" font-size="15" font-weight="650">C2 68.67%</text></g></svg></div><div class="narrow-chart"><svg class="plot narrow-plot" viewBox="0 0 360 262" role="group" aria-label="Success rate comparison"><path d="M52.0 32 V224" class="grid-line"/><text x="52.0" y="244" text-anchor="middle" class="axis-label">70%</text><path d="M127.0 32 V224" class="grid-line"/><text x="127.0" y="244" text-anchor="middle" class="axis-label">80%</text><path d="M202.0 32 V224" class="grid-line"/><text x="202.0" y="244" text-anchor="middle" class="axis-label">90%</text><path d="M277.0 32 V224" class="grid-line"/><text x="277.0" y="244" text-anchor="middle" class="axis-label">100%</text><text x="8" y="32" class="plot-heading">Spatial-Final</text><text x="8" y="68" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 376/400 (94.00%)"><title>C1 · Spatial-Final · 376/400 (94.00%)</title><circle cx="232.00" cy="63.00" r="13" fill="transparent"/><circle cx="232.00" cy="63.00" r="5.5" fill="#09796f"/><text x="357" y="68" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">94.00%</text></g><text x="8" y="99" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 292/400 (73.00%)"><title>C2 · Spatial-Final · 292/400 (73.00%)</title><circle cx="74.50" cy="94.00" r="13" fill="transparent"/><rect x="69.50" y="89.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="99" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">73.00%</text></g><text x="8" y="132" class="plot-heading">Plus-Final</text><text x="8" y="168" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 249/300 (83.00%)"><title>C1 · Plus-Final · 249/300 (83.00%)</title><circle cx="149.50" cy="163.00" r="13" fill="transparent"/><circle cx="149.50" cy="163.00" r="5.5" fill="#09796f"/><text x="357" y="168" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">83.00%</text></g><text x="8" y="199" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 206/300 (68.67%)"><title>C2 · Plus-Final · 206/300 (68.67%)</title><circle cx="42.00" cy="194.00" r="13" fill="transparent"/><rect x="37.00" y="189.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="199" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">68.67%</text></g></svg></div></div>
+<div data-seed-panel="S1"><div class="wide-chart"><svg class="plot wide-plot" viewBox="0 0 900 364" role="group" aria-label="Success rate comparison"><text x="190" y="21" text-anchor="middle" class="plot-heading">Spatial-Final</text><text x="710" y="21" text-anchor="middle" class="plot-heading">Plus-Final</text><text x="190" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes400">400 episodes</text><text x="710" y="42" text-anchor="middle" class="axis-label" data-i18n="episodes300">300 episodes</text><path d="M190 310.00 H710" class="grid-line"/><text x="450" y="304.00" text-anchor="middle" class="axis-label">70%</text><path d="M190 228.00 H710" class="grid-line"/><text x="450" y="222.00" text-anchor="middle" class="axis-label">80%</text><path d="M190 146.00 H710" class="grid-line"/><text x="450" y="140.00" text-anchor="middle" class="axis-label">90%</text><path d="M190 64.00 H710" class="grid-line"/><text x="450" y="58.00" text-anchor="middle" class="axis-label">100%</text><path d="M190 76.30 L710 279.93" fill="none" stroke="#b34d23" stroke-width="3.2" stroke-dasharray="8 5"/><path d="M190 90.65 L710 170.60" fill="none" stroke="#09796f" stroke-width="3.2"/><path d="M178 58.30 L186 76.30" stroke="#b34d23" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 394/400 (98.50%)"><title>C2 · Spatial-Final · 394/400 (98.50%)</title><circle cx="190.00" cy="76.30" r="13" fill="transparent"/><rect x="185.00" y="71.30" width="10" height="10" rx="1" fill="#b34d23"/><text x="175" y="63.3" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">C2 98.50%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 221/300 (73.67%)"><title>C2 · Plus-Final · 221/300 (73.67%)</title><circle cx="710.00" cy="279.93" r="13" fill="transparent"/><rect x="705.00" y="274.93" width="10" height="10" rx="1" fill="#b34d23"/><text x="728" y="284.9333333333333" text-anchor="start" fill="#b34d23" font-size="15" font-weight="650">C2 73.67%</text></g><path d="M178 102.65 L186 90.65" stroke="#09796f" fill="none" opacity=".8"/><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 387/400 (96.75%)"><title>C1 · Spatial-Final · 387/400 (96.75%)</title><circle cx="190.00" cy="90.65" r="13" fill="transparent"/><circle cx="190.00" cy="90.65" r="5.5" fill="#09796f"/><text x="175" y="107.65" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">C1 96.75%</text></g><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 261/300 (87.00%)"><title>C1 · Plus-Final · 261/300 (87.00%)</title><circle cx="710.00" cy="170.60" r="13" fill="transparent"/><circle cx="710.00" cy="170.60" r="5.5" fill="#09796f"/><text x="728" y="175.6" text-anchor="start" fill="#09796f" font-size="15" font-weight="650">C1 87.00%</text></g></svg></div><div class="narrow-chart"><svg class="plot narrow-plot" viewBox="0 0 360 262" role="group" aria-label="Success rate comparison"><path d="M52.0 32 V224" class="grid-line"/><text x="52.0" y="244" text-anchor="middle" class="axis-label">70%</text><path d="M127.0 32 V224" class="grid-line"/><text x="127.0" y="244" text-anchor="middle" class="axis-label">80%</text><path d="M202.0 32 V224" class="grid-line"/><text x="202.0" y="244" text-anchor="middle" class="axis-label">90%</text><path d="M277.0 32 V224" class="grid-line"/><text x="277.0" y="244" text-anchor="middle" class="axis-label">100%</text><text x="8" y="32" class="plot-heading">Spatial-Final</text><text x="8" y="68" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Spatial-Final" aria-label="C1 · Spatial-Final · 387/400 (96.75%)"><title>C1 · Spatial-Final · 387/400 (96.75%)</title><circle cx="252.62" cy="63.00" r="13" fill="transparent"/><circle cx="252.62" cy="63.00" r="5.5" fill="#09796f"/><text x="357" y="68" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">96.75%</text></g><text x="8" y="99" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Spatial-Final" aria-label="C2 · Spatial-Final · 394/400 (98.50%)"><title>C2 · Spatial-Final · 394/400 (98.50%)</title><circle cx="265.75" cy="94.00" r="13" fill="transparent"/><rect x="260.75" y="89.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="99" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">98.50%</text></g><text x="8" y="132" class="plot-heading">Plus-Final</text><text x="8" y="168" fill="#09796f" font-size="13" font-weight="650">C1</text><g class="chart-point" role="button" tabindex="0" data-point="C1|Plus-Final" aria-label="C1 · Plus-Final · 261/300 (87.00%)"><title>C1 · Plus-Final · 261/300 (87.00%)</title><circle cx="179.50" cy="163.00" r="13" fill="transparent"/><circle cx="179.50" cy="163.00" r="5.5" fill="#09796f"/><text x="357" y="168" text-anchor="end" fill="#09796f" font-size="15" font-weight="650">87.00%</text></g><text x="8" y="199" fill="#b34d23" font-size="13" font-weight="650">C2</text><g class="chart-point" role="button" tabindex="0" data-point="C2|Plus-Final" aria-label="C2 · Plus-Final · 221/300 (73.67%)"><title>C2 · Plus-Final · 221/300 (73.67%)</title><circle cx="79.50" cy="194.00" r="13" fill="transparent"/><rect x="74.50" y="189.00" width="10" height="10" rx="1" fill="#b34d23"/><text x="357" y="199" text-anchor="end" fill="#b34d23" font-size="15" font-weight="650">73.67%</text></g></svg></div></div>
+<!-- END CHART -->
+        <div class="point-detail" id="point-detail" aria-live="polite">
+          C1 · Plus-Final — 261/300 (87.00%)
+        </div>
+        <p class="figure-note" data-i18n="chartNote">Success rate · 10k updates. Lines, where shown, connect summary values for the same policy. Select a point for its count.</p>
+      </div>
+      <div class="teaser-reading">
+        <p id="teaser-verdict" class="verdict" data-i18n="verdictS1">The ranking flips.</p>
+        <p id="teaser-explanation" data-i18n="explainS1">C2 leads C1 by 1.75 points on Spatial. C1 leads C2 by 13.33 points on the Plus subset.</p>
+        <p class="muted" data-i18n="chartLimit">The reversal appears in S1 only. This compares complete C1 and C2 recipes. Crop and random-stream differences limit causal attribution.</p>
+        <div class="seed-summary">
+          <span data-i18n="summaryS0">S0 · C1 leads C2 on both sets</span>
+          <span data-i18n="summaryS1">S1 · the C1/C2 ranking reverses</span>
+        </div>
+      </div>
+    </section>
       <div class="table-scroll">
         <table>
           <caption data-i18n="tableCaption">Final results by continuation seed and recipe</caption>
@@ -236,8 +458,28 @@
       </div>
     </section>
 
+
+    <section id="perturbations" class="section wide showcase-section">
+      <div class="section-intro prose"><p class="eyebrow" data-en="06 / PERTURBATIONS" data-zh="06 / 扰动分析">06 / PERTURBATIONS</p><h2 class="" data-en="Robustness across perturbations" data-zh="不同扰动下的鲁棒性">Robustness across perturbations</h2><p class="" data-en="Paired descriptive results on the fixed Plus-Final Spatial subset. Choose a seed or compare both, then open a category schematic." data-zh="固定 Plus-Final Spatial 子集上的配对描述性结果。可选择种子或同时比较，并打开类别示意。">Paired descriptive results on the fixed Plus-Final Spatial subset. Choose a seed or compare both, then open a category schematic.</p></div>
+      <div class="breakdown-toolbar">
+        <div class="segmented" role="group" aria-label="Breakdown seed" data-aria-en="Breakdown seed" data-aria-zh="分类分析种子">
+          <button type="button" data-breakdown-seed="S0" aria-pressed="false">S0</button>
+          <button type="button" data-breakdown-seed="S1" aria-pressed="true">S1</button>
+          <button type="button" data-breakdown-seed="both" aria-pressed="false"><span class="" data-en="Both" data-zh="双种子">Both</span></button>
+        </div>
+        <div class="chart-legend"><span class="c1-key">C1</span><span class="c2-key">C2</span></div>
+      </div>
+      <div id="breakdown-chart" class="breakdown-chart"></div>
+      <div class="evidence-note"><p class="" data-en="Sensor Noise: C1 − C2 is −1.61 pp in S0 and +27.42 pp in S1. Category comparisons are exploratory. Cropping and random-stream differences limit causal attribution." data-zh="传感器噪声下，C1 − C2 在 S0 为 −1.61 个百分点，在 S1 为 +27.42 个百分点。分类对比属于探索性分析，裁剪与随机流差异限制了因果归因。">Sensor Noise: C1 − C2 is −1.61 pp in S0 and +27.42 pp in S1. Category comparisons are exploratory. Cropping and random-stream differences limit causal attribution.</p></div>
+    </section>
+    <section id="failure" class="section wide showcase-section">
+      <div class="section-intro prose"><p class="eyebrow" data-en="07 / FAILURE CASES" data-zh="07 / 失败案例">07 / FAILURE CASES</p><h2 class="" data-en="Where does the policy fail?" data-zh="策略在哪里失败？">Where does the policy fail?</h2><p class="" data-en="Four observed failures from the paired cases. Height traces describe the measured end-effector motion. Contact and object state are unavailable in these logs." data-zh="以下为配对案例中的四次实际失败。高度曲线描述实测末端运动。日志缺少接触和物体状态。">Four observed failures from the paired cases. Height traces describe the measured end-effector motion. Contact and object state are unavailable in these logs.</p></div>
+      <div id="failure-cases" class="failure-list"></div>
+      <p class="figure-note" data-en="Possible explanations remain unverified. A failed predicate alone cannot identify perception, grasp, transport or placement as the cause." data-zh="可能原因仍待验证。仅凭成功谓词为假，无法确定感知、抓取、搬运或放置环节的因果归因。">Possible explanations remain unverified. A failed predicate alone cannot identify perception, grasp, transport or placement as the cause.</p>
+    </section>
+
     <section id="reproduce" class="section prose" aria-labelledby="reproduce-title">
-      <p class="eyebrow" data-i18n="reproduceKicker">04 / REPRODUCE</p>
+      <p class="eyebrow" data-i18n="reproduceKicker">08 / REPRODUCE</p>
       <h2 id="reproduce-title" data-i18n="reproduceTitle">Recompute the statistics</h2>
       <p data-i18n="reproduceIntro">From the v1.0.1 repository, install the analysis dependencies in an isolated environment and verify the released files. The final command checks the released episode records against the reference comparisons.</p>
       <pre class="command-block"><code>git clone --branch v1.0.1 https://github.com/Lyan-X/VLA-Adapter-Robustness.git
@@ -251,7 +493,7 @@ python -m unittest discover -s tests -v</code></pre>
     </section>
 
     <section id="citation" class="section prose" aria-labelledby="citation-title">
-      <p class="eyebrow" data-i18n="citationKicker">05 / CITATION</p>
+      <p class="eyebrow" data-i18n="citationKicker">09 / CITATION</p>
       <div class="panel-header">
         <h2 id="citation-title" data-i18n="citationTitle">Citation</h2>
         <button type="button" class="text-button copy-button" id="copy-citation" data-i18n="copyCitation">Copy citation</button>
@@ -278,7 +520,7 @@ python -m unittest discover -s tests -v</code></pre>
   <footer class="footer">
     <div class="prose">
       <p data-i18n-html="credits">Website template adapted from <a href="https://nerfies.github.io/">Nerfies</a> by Keunhong Park et al. Layout and interactions were modified for this study. The adapted template is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-      <p><a href="https://github.com/nerfies/nerfies.github.io/tree/657409a62d59a93163872c0e4921cf651b987810" data-i18n="templateSource">Pinned template source</a> · <a href="./LICENSES.md" data-i18n="licenses">Licenses and credits</a></p>
+      <p><a href="https://github.com/nerfies/nerfies.github.io/tree/657409a62d59a93163872c0e4921cf651b987810" data-i18n="templateSource">Pinned template source</a> · <a href="./LICENSES.md" data-i18n="licenses">Licenses and credits</a> · <a href="./visual-provenance.json" data-en="Visual provenance" data-zh="视觉来源">Visual provenance</a></p>
     </div>
   </footer>
   <noscript>
