@@ -1,5 +1,7 @@
 # VLA-Adapter 鲁棒性研究
 
+[项目主页](https://lyan-x.github.io/VLA-Adapter-Robustness/)
+
 本项目在 LIBERO 上独立复现 VLA-Adapter，开展参数高效微调与双相机鲁棒性分析。仓库包含项目代码、脱敏统计和技术文档，与上游作者的项目独立维护。
 
 [English](README.md) · [模型结构](docs/architecture.md) · [复现说明](docs/reproducibility.md) · [局限](docs/limitations.md) · [许可证核查](LICENSE_REVIEW.md)
